@@ -1,0 +1,12 @@
+body::before {
+    content: "";
+    position: absolute;
+    background: url("https://source.unsplash.com/1600x900/?typing");
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.8;
+    filter: blur(5px);
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@1,300&display=swap" rel="stylesheet">
+    <title>Old Devices Keyboard</title>
+    <style type="text/css" media="all">
+        * {
+            margin: 0;
+            padding: 0;
+            box-shadow: border-box;
+        }
+        .OldDevicesKeyboard {
+            margin-top: 15rem;
+            background: skyblue;
+            height: 50vh;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: repeat(4, 1fr);
+            justify-items: center;
+            align-items: center;
+            font-size: 24px;
+            font-family: 'Karla', sans-serif;
+            /*border-radius: 15px;*/
+            border: none;
+            column-gap: 6px;
+            row-gap: 6px;
+            padding: 10px 4px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 98%;
+            
+        }
+
+        .OldDevicesKeyboard div {
+            border: 0.8px solid;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 10px;
+            background: linear-gradient(45deg,darkgreen, transparent);
+           /* border-radius: 20px;*/
+        }
+        .OldDevicesKeyboard div:hover {
+            opacity: 0.9;
+
+        }
+        .small {
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+
+    </style>
+</head>
+<body>
+    <input type="text" name="HiddenText" id="HiddenText" value="" />
+    <div class="OldDevicesKeyboard">
+        <div class="keypads">
+            1
+            <span class="small">.,@1 </span>
+        </div>
+        <div class="keypads">
+            2  <span class="small">abc2</span>
+        </div>
+        <div class="keypads">
+            3  <span class="small">def3</span>
+        </div>
+        <div class="keypads">
+            4  <span class="small">ghi4</span>
+        </div>
+        <div class="keypads">
+            5  <span class="small">jkl5</span>
+        </div>
+        <div class="keypads">
+            6  <span class="small">mno6</span>
+        </div>
+        <div class="keypads">
+            7  <span class="small">pqrs7</span>
+        </div>
+        <div class="keypads">
+            8  <span class="small">tuv8</span>
+        </div>
+        <div class="keypads">
+            9  <span class="small">wxyz9</span>
+        </div>
+        <div class="keypads">
+            *
+        </div>
+        <div class="keypads">
+            0  <span class="small"> 0 </span>
+        </div>
+        <div class="keypads">
+            #
+        </div>
+
+
+
+
+    </div>
+</body>
+<script type="text/javascript" charset="utf-8">
+    let index;
+    let PreviousClickedPad = "";
+    let keypads = document.getElementsByClassName("keypads");
+
+    Array.from(keypads).forEach(keypad=> {
+        keypad.addEventListener("click", (e)=> {
+             if(e.target.classList[0] == "small"){
+                target = e.target.parentNode;
+             }
+             else {
+                 target = e.target;
+             }
+            //console.log(target);
+            PadsValueStr = target.getElementsByTagName("span")[0].innerHTML;
+            if (PreviousClickedPad === target) {
+                t2 = Date.now();
+                //console.log((t2-t1)/1000 < 4);
+                if((t2-t1)/1000 < 1){
+                index += 1;
+                }
+                else {
+                    index = 0;
+                }
+                t1 = Date.now();
+                if (index > (PadsValueStr.length-1)) {
+                    index = index - (PadsValueStr.length);
+                }
+            } else {
+                index = 0;
+                t1 = Date.now();
+                //console.log(t1)
+            }
+           PreviousClickedPad = target;
+
+            //console.log(PadsValueStr);
+            DesiredChar = PadsValueStr[index];
+            console.log(DesiredChar);
+            if(index > 0){
+              HiddenText.value = HiddenText.value.substr(0,HiddenText.value.length-1) + DesiredChar; 
+            } 
+            else {
+            HiddenText.value += DesiredChar;
+            }
+        })
+    })
+</script>
+</html>
