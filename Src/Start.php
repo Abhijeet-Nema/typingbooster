@@ -1,4 +1,4 @@
-<?php require "Components/_DbConnection.php"; ?>
+<?php require "../Components/_DbConnection.php"; ?>
 <?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <?php require "Components/_Bootstrap.php"; ?>
+    <?php require "../Components/_Bootstrap.php"; ?>
     <link rel="icon"
         href="https://www.clipartmax.com/png/middle/361-3617152_typing-icon-clipart-computer-keyboard-computer-icons-data-entry-png.png" />
     <title>Start Your Game - Beginner</title>
@@ -208,16 +208,16 @@
 
 <body>
     <!-- Navbar Here -->
-    <?php require "Components/_Navbar.php"; ?>
+    <?php require "../Components/_Navbar.php"; ?>
 
     <!-- <div id="Status">
         <div> Time remaining - <span id="Time">1:00</span> </div>
     </div> -->
     <div class="TargerDiv mt-2">
-        <pre id="Target">Space</pre>
+        <marquee scrollamount="10" direction="left"><pre id="Target">Space</pre></marquee>
     </div>
     <div>
-        <pre id="YourInputText"></pre>
+        <pre id="YourInputText">Press Enter to Start.</pre>
     </div>
     <input type="hidden" name="ShowInputText" id="ShowInputText">
     <div class="VirtualKeyboard">
@@ -281,7 +281,7 @@
 
         </div>
     </div>
-    <?php require "Components/_Footer.php"; ?>
+    <?php require "../Components/_Footer.php"; ?>
 </body>
 <script>
 // Grabbing the DOM elements
@@ -290,8 +290,8 @@ let KeyboardBindings = document.getElementsByClassName("KeyboardBindings");
 let AlphabeticalKeys = document.getElementsByClassName("AlphabeticalKeys");
 let ShowInputText = document.getElementById("ShowInputText");
 let Target = document.getElementById("Target");
-let Wrong_Answer = new Audio("Sounds/Wrong_Answer.mp3");
-let Correct_Answer = new Audio("Sounds/Correct_Answer.mp3");
+let Wrong_Answer = new Audio("../Sounds/Wrong_Answer.mp3");
+let Correct_Answer = new Audio("../Sounds/Correct_Answer.mp3");
 let Words;
 let WordsDone = [];
 
@@ -367,23 +367,29 @@ function PrintKeys(Key) {
     CheckResult(BtnKey);
 
 }
-window.addEventListener("keydown", (e) => {
-    e.preventDefault();
-    // console.log(e.key);
 
-    if ((e.keyCode > 47 && e.keyCode < 58) || (e.keyCode > 64 && e.keyCode < 91) || (e.keyCode > 96 && e
-            .keyCode < 123) || e.key == " " || e.key == "." || e.key == ",") {
-        Array.from(KeyboardBindings).forEach(Key => {
-            if (Key.innerHTML.toLowerCase() == e.key.toLowerCase()) {
-                Key.style.background = "black";
-                setTimeout(() => {
-                    Key.style.background = "#3d3d3d";
-                }, 500)
-            } else {
-                Key.style.background = "#3d3d3d";
+window.addEventListener("keydown",(e)=>{
+    if(e.key == "Enter"){
+        YourInputText.innerText = "";
+        window.addEventListener("keydown", (e) => {
+            e.preventDefault();
+            // console.log(e.key);
+
+            if ((e.keyCode > 47 && e.keyCode < 58) || (e.keyCode > 64 && e.keyCode < 91) || (e.keyCode > 96 && e
+                .keyCode < 123) || e.key == " " || e.key == "." || e.key == ",") {
+                Array.from(KeyboardBindings).forEach(Key => {
+                    if (Key.innerHTML.toLowerCase() == e.key.toLowerCase()) {
+                        Key.style.background = "black";
+                        setTimeout(() => {
+                            Key.style.background = "#3d3d3d";
+                        }, 500)
+                    } else {
+                        Key.style.background = "#3d3d3d";
+                    }
+                })
+                PrintKeys(e.key);
             }
         })
-        PrintKeys(e.key);
     }
 })
 
