@@ -1,15 +1,22 @@
 <?php require "../Components/_DbConnection.php";
     $Err = false;
     $AccCreated = false;
+    session_start();
+    if(isset($_SESSION["loggedIn"])){
+        header("location: Home.php");
+    }
+
 ?>
 <!doctype html>
 <html lang="en">
 
 <head>
+    <title>Sign up</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
+     <link rel="icon" href="../Img/Logo_1.png" />
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
@@ -98,10 +105,10 @@
         z-index: 2;
     }
 
-    .Eyes:hover {
+    /* .Eyes:hover {
         opacity: 0.8;
         color: black;
-    }
+    } */
 
     .Inputs:focus~label,
     .Inputs:not(:placeholder-shown):valid~label {
@@ -191,8 +198,11 @@
         width: 100%;
         z-index: 3;
     }
+
+    a {
+        text-decoration: none;
+    }
     </style>
-    <title>Sign up</title>
 </head>
 
 <body>
@@ -201,6 +211,16 @@
         $UserName = trim($_POST["UserName"], " ");
         $Password = trim($_POST["Password"], " ");
         $ConfirmPassword = trim($_POST["ConfirmPassword"], " ");
+
+        #Replacing <> with &lt and &gt
+        $UserName = str_replace("<","&lt",$UserName);
+        $UserName = str_replace(">","&gt",$UserName);
+
+        $Password = str_replace("<","&lt",$Password);
+        $Password = str_replace(">","&gt",$Password);
+
+        $ConfirmPassword = str_replace("<","&lt",$ConfirmPassword);
+        $ConfirmPassword = str_replace(">","&gt",$ConfirmPassword);
         $AvtaarSrc = trim($_POST["AvtaarSrc"], " ");
 
         // echo "$UserName $Password $ConfirmPassword $AvtaarSrc";
