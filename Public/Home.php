@@ -249,14 +249,14 @@ if($XP < 1){
 
         <div id="Info" class="Info">
             <div class="Help text-center my-1">
-                <p class="headInfo">Pratice avoiding the undesirable Typoo's while trying to type rapidly </p>
+                <p class="headInfo">Practice avoiding the undesirable Typos while trying to type rapidly </p>
                 <img src="https://4.bp.blogspot.com/-0BUUYKgT8Hs/WgX-hvsTGGI/AAAAAAAAAas/vgw6TwHg1X451I7RuSUeGup6AUAFrpd2wCLcBGAs/s1600/positions%2Bos%2Bfingers.gif"
                     width="80%" alt="">
                 <p class="list-group-item list-group-item-warning Tip my-3"><b>General Tip:</b> Place your both Hands on
                     your keyboard as shown while Typing.</p>
-                <p class="list-group-item list-group-item-warning Tip my-3"><b>Game Tip:</b> Start Typing Rapidly with
+                <p class="list-group-item list-group-item-warning Tip my-3"><b>Game Tip:</b> Start Typing initially with
                     eyes
-                    on keyboard. When You start to understand your Keyboard, Now pratice without seeing it.</p>
+                    on keyboard. When You start to understand your Keyboard, Now practice without seeing it.</p>
             </div>
         </div>
 
@@ -297,7 +297,7 @@ if($XP < 1){
             //   console.log(e.target.innerText);
             let AppendHTML;
             if (e.target.innerText === "Training") {
-                AppendHTML = `<p class="headInfo my-3 p-2"> Pratcice and Learn Typing with three difficulties level : Beginner, Intermediate & Expert</p>
+                AppendHTML = `<p class="headInfo my-3 p-2"> Practice and Learn Typing with three difficulties level : Beginner, Intermediate & Expert</p>
         <p class="headInfo my-3 p-2"> There will be 3 rounds in each level and 5-5 targets in each round. </p>
         <hr>
         <p class="headInfo text-center my-3 p-2"> XP's Chart for each successfull Target : </p>

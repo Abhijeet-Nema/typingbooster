@@ -236,7 +236,7 @@
     }
     
     ?>
-    <div id="logo">Typing Bootser</div>
+    <div id="logo">Typing Booster</div>
     <div class="container mt-4">
         <h2 class="text-center">Modify Password by your UID</h2>
 

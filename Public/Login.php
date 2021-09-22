@@ -218,7 +218,7 @@
     }
     
     ?>
-    <div id="logo">Typing Bootser</div>
+    <div id="logo">Typing Booster</div>
     <div class="container mt-4">
         <h2 class="text-center">Login to your Existing Account</h2>
         <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
