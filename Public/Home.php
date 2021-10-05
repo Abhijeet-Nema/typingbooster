@@ -218,8 +218,8 @@ if($XP < 1){
                     class="OptionsBtn my-1">Training</button>
                 <button id="ChallenegesOpt" onclick="ShowOptMenu('ChallengesMenu',this.id)"
                     class="OptionsBtn my-1">Challenges</button>
-                    <button class="OptionsBtn my-1">Profile</button>
-                    <button class="OptionsBtn my-1">Report/Contact Us</button>
+                   <a href="Profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
+                   <a href="ContactUs.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
                 <a href="LogOut.php"><button class="OptionsBtn my-1">Exit</button></a>
             </div>
             <div id="TrainingMenu" class="SubMenu Training my-4">
@@ -349,8 +349,8 @@ if($XP < 1){
                 Info.innerHTML = AppendHTML;
 
             }
-            else if (e.target.innerText === "Profile") {
-                AppendHTML = `<p style="font-size:20px;" class="my-2 p-2"> Manage Profile. Update avtaar and password. Check your progress in the Profile section.  </p>
+            else if (e.target.innerText === "My Profile") {
+                AppendHTML = `<p style="font-size:20px;" class="my-2 p-2"> Manage Profile. Update avtaar and password. Check your progress in the My Profile section.  </p>
                 <hr>
                 `;
                 Info.innerHTML = AppendHTML;

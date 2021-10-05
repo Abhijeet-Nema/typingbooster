@@ -98,6 +98,9 @@
             padding-bottom: 20px !important;
         }
 
+        #Target{
+            font-size: 22px !important;
+        }
     }
 
     /* Media Query for display having width less than 700px ends here */

@@ -10,3 +10,10 @@ body::before {
     opacity: 0.8;
     filter: blur(5px);
 }
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}

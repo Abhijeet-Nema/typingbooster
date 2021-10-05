@@ -232,6 +232,7 @@
             </div>
             <?php if($Err == "Invalid Password"){ echo '<div class="Alert Small"><i class="fas fa-exclamation-circle" style="font-size:13px;color:red"></i> '.$Err.'</div>'; }  ?>
             <div class="mt-2"><a href="ForgotPassword.php">Forgot Password (UID)</a></div>
+            <div class="mt-2"><a href="ContactUs.php">Facing trouble / Contact us</a></div>
             <div class="mt-3 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Login</button>
                 <span><a href="SignUp.php">Don't have an account/Sign up</a></span>

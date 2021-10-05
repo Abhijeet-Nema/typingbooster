@@ -58,6 +58,7 @@
             transform: translate(-50%, -50%);
         }
 
+
     }
 
     /* Media Queries Ends here*/
@@ -269,6 +270,7 @@
             <div class="mt-3 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Update Account</button>
             </div>
+            <div class="mt-2"><a href="ContactUs.php">Facing trouble / Contact us</a></div>
         </form>
     </div>
 
