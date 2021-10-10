@@ -210,7 +210,7 @@
             else {
                 $PassHash = password_hash($NewPassword, PASSWORD_DEFAULT);
                 // Sql for Updating Password 
-                $sql = "UPDATE `usersbase` SET `Password` = '$PassHash' WHERE `usersbase`.`UserID` = 37";
+                $sql = "UPDATE `usersbase` SET `Password` = '$PassHash' WHERE `usersbase`.`UserID` = $UID";
                 $Result = mysqli_query($Connection,$sql);
                  if($Result){ 
                      echo ' <div class="fixed-top"></div>

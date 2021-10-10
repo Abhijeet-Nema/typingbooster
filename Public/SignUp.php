@@ -118,14 +118,14 @@
         transform: scale(0.8);
     }
 
-    .Avtaar {
+    .Avatar {
         border-radius: 50%;
         height: 73px;
         width: 73px;
         user-select: none;
     }
 
-    .Avtaars>div {
+    .Avatars>div {
         /* background: blue; */
         background: rgba(57, 145, 228, 0.521);
         width: 100%;
@@ -136,7 +136,7 @@
         cursor: pointer;
     }
 
-    .Avtaars {
+    .Avatars {
         /* border: 1px solid; */
         padding: 10px;
         display: grid;
@@ -159,7 +159,7 @@
         font-size: 18px;
     }
 
-    .AvtaarsCon>span {
+    .AvatarsCon>span {
         background: black;
         padding: 5px;
         font-size: 18px;
@@ -221,9 +221,9 @@
 
         $ConfirmPassword = str_replace("<","&lt",$ConfirmPassword);
         $ConfirmPassword = str_replace(">","&gt",$ConfirmPassword);
-        $AvtaarSrc = trim($_POST["AvtaarSrc"], " ");
+        $AvatarSrc = trim($_POST["AvatarSrc"], " ");
 
-        // echo "$UserName $Password $ConfirmPassword $AvtaarSrc";
+        // echo "$UserName $Password $ConfirmPassword $AvatarSrc";
         if($UserName == ""){
             $Err = "Invalid User Name";
             // echo "<script> alert('".$Err."');  </script>";
@@ -232,8 +232,8 @@
             $Err = "Invalid Password";
             // echo "<script> alert('".$Err."');</script>";
         }
-        if($AvtaarSrc == ""){
-            $Err = "Select your Avtaar";
+        if($AvatarSrc == ""){
+            $Err = "Select your Avatar";
             // echo "<script> alert('".$Err."');</script>";
         }
 
@@ -255,7 +255,7 @@
                 $PasswordHash = password_hash($Password,PASSWORD_DEFAULT);
                 // echo $PasswordHash;
                 // sql for insertion of user data 
-                 $sql = "INSERT INTO `usersbase` (`UserName`, `Password`, `AvtaarSrc`, `TimeOfCreation`) VALUES ('$UserName', '$PasswordHash', '$AvtaarSrc', current_timestamp())";
+                 $sql = "INSERT INTO `usersbase` (`UserName`, `Password`, `AvatarSrc`, `TimeOfCreation`) VALUES ('$UserName', '$PasswordHash', '$AvatarSrc', current_timestamp())";
                  $Result = mysqli_query($Connection,$sql);
                 //  echo var_dump($Result);
                  if($Result){
@@ -299,22 +299,22 @@
                     id="ConfirmPassword"><label for="ConfirmPassword">Confirm Password</label><span id="ConfirmPassEye"
                     onclick="TogglePassword(this.id)" class="Eyes"><i class="fa fa-eye"></i></span></div>
             <?php if($Err == "Entered Passwords do not match !" || $Err == "Invalid Password"){ echo '<div class="Alert Small"><i class="fas fa-exclamation-circle" style="font-size:13px;color:red"></i> '.$Err.'</div>'; }  ?>
-            <div class="AvtaarsCon mt-3">
-                <span> Choose Your Avtaar -</span>
-                <div class="Avtaars">
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Boy_1.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Girl_1.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Boy_2.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Girl_2.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Boy_3.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Gril_4.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Boy_4.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Girl_3.jpg" alt="Avtaars"></div>
-                    <div class="AvtaarDiv"><img class="Avtaar" src="../Img/Boy_5.jpg" alt="Avtaars"></div>
-                    <input type="hidden" id="AvtaarSrc" name="AvtaarSrc">
+            <div class="AvatarsCon mt-3">
+                <span> Choose Your Avatar -</span>
+                <div class="Avatars">
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Gril_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_5.jpg" alt="Avatars"></div>
+                    <input type="hidden" id="AvatarSrc" name="AvatarSrc">
                 </div>
             </div>
-            <?php if($Err == "Select your Avtaar"){ echo '<div class="Alert Small"><i class="fas fa-exclamation-circle" style="font-size:13px;color:red"></i> '.$Err.'</div>'; }  ?>
+            <?php if($Err == "Select your Avatar"){ echo '<div class="Alert Small"><i class="fas fa-exclamation-circle" style="font-size:13px;color:red"></i> '.$Err.'</div>'; }  ?>
             <?php if($Err){ echo '<span class="mt-2 Alert">*All Feilds are required to be properly filled</span>';}?>
             <div class="mt-2 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Sign up</button>
@@ -331,39 +331,41 @@
 </body>
 <script>
 //   Grabbing the DOM elements 
-let AvtaarDivs = document.getElementsByClassName("AvtaarDiv");
-let AvtaarImgs = document.getElementsByClassName("Avtaar");
-let AvtaarSrc = document.getElementById("AvtaarSrc");
+let AvatarDivs = document.getElementsByClassName("AvatarDiv");
+let AvatarImgs = document.getElementsByClassName("Avatar");
+let AvatarSrc = document.getElementById("AvatarSrc");
 // let ConfirmPassEye = document.getElementById("ConfirmPassEye");
 // let PassEye = document.getElementById("PassEye");
 // let Password = document.getElementById("Password");
 // let ConfirmPassword = document.getElementById("ConfirmPassword");
 
-//   Highlighting the selected Avtaar and taking its src 
-Array.from(AvtaarDivs).forEach(AvtaarParentDiv => {
-    AvtaarParentDiv.addEventListener("click", (e) => {
+//   Highlighting the selected Avatar and taking its src 
+
+Array.from(AvatarDivs).forEach(AvatarParentDiv => {
+    AvatarParentDiv.addEventListener("click", (e) => {
         // console.log(e.target.getElementsByTagName("img")[0]);
         if (e.target.getElementsByTagName("img")[0] != undefined) {
-            AvtaarSrc.value = e.target.getElementsByTagName("img")[0].src;
+            AvatarSrc.value = e.target.getElementsByTagName("img")[0].src;
         } else {
             return;
         }
         HighlightingDiv();
     })
 })
-Array.from(AvtaarImgs).forEach(AvtaarImg => {
-    AvtaarImg.addEventListener("click", (e) => {
-        AvtaarSrc.value = e.target.src;
+
+Array.from(AvatarImgs).forEach(AvatarImg => {
+    AvatarImg.addEventListener("click", (e) => {
+        AvatarSrc.value = e.target.src;
         HighlightingDiv();
     })
 })
 
 function HighlightingDiv() {
-    Array.from(AvtaarDivs).forEach(AvtaarParentDiv => {
-        if (AvtaarSrc.value == AvtaarParentDiv.getElementsByTagName("img")[0].src) {
-            AvtaarParentDiv.style.background = "blue";
+    Array.from(AvatarDivs).forEach(AvatarParentDiv => {
+        if (AvatarSrc.value == AvatarParentDiv.getElementsByTagName("img")[0].src) {
+            AvatarParentDiv.style.background = "blue";
         } else {
-            AvtaarParentDiv.style.background = "rgba(57, 145, 228, 0.521)";
+            AvatarParentDiv.style.background = "rgba(57, 145, 228, 0.521)";
         }
     })
 }

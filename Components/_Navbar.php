@@ -6,7 +6,7 @@ if (!isset($_SESSION["loggedIn"])) {
 
   $LoggedIn = true;
   $UserName = $_SESSION["UserName"];
-  $AvtaarSrc = $_SESSION["AvtaarSrc"];
+  $AvatarSrc = $_SESSION["AvatarSrc"];
 
 
   $sql = "SELECT * FROM `usersbase` WHERE `UserName` = '$UserName'";
@@ -37,7 +37,7 @@ echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
            '.$UserName.'
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li class="dropdown-item px-4 my-1"><img style="border-radius: 50%;" class="DP" src="'.$AvtaarSrc.'" alt="Your Avtaar" width="60" height="60"
+            <li class="dropdown-item px-4 my-1"><img style="border-radius: 50%;" class="DP" src="'.$AvatarSrc.'" alt="Your Avatar" width="60" height="60"
                 class="d-inline-block align-text-top"><span> '.$UserName.'</span></li>
             <li class="dropdown-item px-4 my-1">XP Earned : <strong> '.$XP.' </strong> </li>
             <li class="dropdown-item px-4 my-1">My UID : '.$UserID.' <small> (for account recovery) </small> </li>

@@ -427,9 +427,13 @@
         <hr>
         <p>XP earned : <span id="XPGained"> </span></p>
         <form action="UpdateXP.php" method="POST">
-            <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <input type="hidden" name="Difficulty" value="<?php echo $DifficultySelected; ?>">
-            <button type="submit" class="btn btn-primary">Exit to Menu</button>
+            <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
+            <input type="hidden" id="mistakesDone" name="mistakesDone">
+            <input type="hidden" id="minutesTaken" name="minutesTaken">
+            <input type="hidden" id="secondsTaken" name="secondsTaken">
+            <input type="hidden" id="targetsDone" name="targetsDone">
+            <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>
@@ -457,7 +461,11 @@ let resultModal = document.getElementById("resultModal");
 let Cleared = document.getElementById("Cleared");
 let Wrongs = document.getElementById("Wrongs");
 let TimeTaken = document.getElementById("TimeTaken");
+let secondsTaken = document.getElementById("secondsTaken");
+let minutesTaken = document.getElementById("minutesTaken");
 let XPGained = document.getElementById("XPGained");
+let mistakesDone = document.getElementById("mistakesDone");
+let targetsDone = document.getElementById("targetsDone");
 let XPGainedByUser = document.getElementById("XPGainedByUser");
 
 <?php
@@ -544,8 +552,7 @@ startBtn.addEventListener("click", () => {
         // console.log(e.key);
 
         if ((e.keyCode > 47 && e.keyCode < 58) || (e.keyCode > 64 && e.keyCode < 91) || (e.keyCode >
-                96 && e
-                .keyCode < 123) || e.key == " " || e.key == "." || e.key == ",") {
+                96 && e.keyCode < 123) || e.key == " " || e.key == "." || e.key == "," || e.key == "0") {
             Array.from(KeyboardBindings).forEach(Key => {
                 if (Key.innerHTML.toLowerCase() == e.key.toLowerCase()) {
                     Key.style.background = "black";
@@ -619,12 +626,12 @@ function CheckResult(Key) {
                 Wrongs.innerText = wrongCount;
                 let Seconds = Number(Sec.innerText);
                 let Minutes = Number(Min.innerText);
-                if (Seconds == 59) {
-                    Seconds = 0;
-                    Minutes += 1;
-                } else {
-                    Seconds += 1;
-                }
+                // if (Seconds == 59) {
+                //     Seconds = 0;
+                //     Minutes += 1;
+                // } else {
+                //     Seconds += 1;
+                // }
                 if (Minutes == 0) {
                     TimeTaken.innerText = `${Seconds} seconds`;
                 } else if (Minutes == 1) {
@@ -658,6 +665,10 @@ function CheckResult(Key) {
                 XP = Math.round(XP);
                 XPGained.innerText = XP;
                 XPGainedByUser.value = XP;
+                mistakesDone.value = wrongCount;
+                secondsTaken.value = Seconds;
+                minutesTaken.value = Minutes;
+                targetsDone.value = WordsDone.length;
                 resultModal.style.display = "block";
                 RoundsBg.style.display = "block";
                 Target.innerText = "                                   ";

@@ -350,7 +350,7 @@ if($XP < 1){
 
             }
             else if (e.target.innerText === "My Profile") {
-                AppendHTML = `<p style="font-size:20px;" class="my-2 p-2"> Manage Profile. Update avtaar and password. Check your progress in the My Profile section.  </p>
+                AppendHTML = `<p style="font-size:20px;" class="my-2 p-2"> Manage Profile. Update Avatar and password. Check your progress in the My Profile section.  </p>
                 <hr>
                 `;
                 Info.innerHTML = AppendHTML;

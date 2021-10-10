@@ -200,7 +200,7 @@
         else {
             $Data = mysqli_fetch_assoc($Result);
             $HashedPassword = $Data["Password"];
-            $AvtaarSrc = $Data["AvtaarSrc"];
+            $AvatarSrc = $Data["AvatarSrc"];
             $UserNameInDb = $Data["UserName"];
             // echo $HashedPassword;
             $is_Verified = password_verify($Password,$HashedPassword);
@@ -210,7 +210,7 @@
             }
             else {
             $_SESSION["UserName"] = $UserNameInDb;
-            $_SESSION["AvtaarSrc"] = $AvtaarSrc;
+            $_SESSION["AvatarSrc"] = $AvatarSrc;
             $_SESSION["loggedIn"] = true;
            header("location: Home.php");
              }
