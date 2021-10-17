@@ -126,7 +126,7 @@ if($XP < 1){
             margin: auto;
             display: flex;
             flex-direction: column;
-            background: rgba(33, 37, 37, 0.509);
+            background: rgba(33, 37, 37, 0.589);
             width: 98%;
             align-items: center;
             border-radius: 10px;
@@ -234,11 +234,11 @@ if($XP < 1){
                 </form>
             </div>
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
-                <button class="ChallengesOpts OptionsBtn my-1">Time Challenege</button>
-                <button class="ChallengesOpts OptionsBtn my-1">Patience Challenge
+               <a href="cpmChallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
+                <button class="ChallengesOpts OptionsBtn my-1">Quick Response test
                     <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
-                <button class="ChallengesOpts OptionsBtn my-1">Mouse Challenege
+                <button class="ChallengesOpts OptionsBtn my-1">Experience Nostalgia
                     <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
                 <button id="CLoseChallenegsMenu" onclick="ShowOptMenu('MenuOptions',this.id)"

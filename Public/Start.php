@@ -548,7 +548,7 @@ startBtn.addEventListener("click", () => {
     startTimer();
     CheckResult();
     window.addEventListener("keydown", (e) => {
-        e.preventDefault();
+        // e.preventDefault();
         // console.log(e.key);
 
         if ((e.keyCode > 47 && e.keyCode < 58) || (e.keyCode > 64 && e.keyCode < 91) || (e.keyCode >

@@ -8,13 +8,53 @@ if (!isset($_SESSION["loggedIn"])) {
 
 if($_SERVER["REQUEST_METHOD"] == "POST"){
     require "../Components/_DbConnection.php"; 
-    
-    $Difficulty = $_POST["Difficulty"];
-    $XPGainedByUser = $_POST["XPGainedByUser"];
-    $targetsDone = $_POST["targetsDone"];
-    $mistakesDone = $_POST["mistakesDone"];
-    $minutesTaken = $_POST["minutesTaken"];
-    $secondsTaken = $_POST["secondsTaken"];
+
+    if(isset($_POST["Difficulty"])){
+        $Difficulty = $_POST["Difficulty"];
+    }
+    else {
+        $Difficulty = 0;
+    }
+
+    if(isset($_POST["XPGainedByUser"])){
+        $XPGainedByUser = $_POST["XPGainedByUser"];
+    }
+    else {
+        $XPGainedByUser = 0;
+    }
+
+    if(isset($_POST["targetsDone"])){
+        $targetsDone = $_POST["targetsDone"];
+    }
+    else {
+        $targetsDone = 0;
+    }
+
+    if(isset($_POST["mistakesDone"])){
+        $mistakesDone = $_POST["mistakesDone"];
+    }
+    else {
+        $mistakesDone = 0;
+    }
+
+    if(isset($_POST["minutesTaken"])){
+        $minutesTaken = $_POST["minutesTaken"];
+    }
+    else {
+        $minutesTaken = 0;
+    }
+
+    if(isset($_POST["secondsTaken"])){
+        $secondsTaken = $_POST["secondsTaken"];
+    }
+    else {
+        $secondsTaken = 0;
+    }
+
+    // echo var_dump($targetsDone);
+    // echo var_dump($Difficulty);
+    // echo var_dump($XPGainedByUser);
+    // echo var_dump($minutesTaken);
 
     $UserName = $_SESSION["UserName"];
 
@@ -69,30 +109,17 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $sql = "UPDATE `usersbase` SET `XP` = '$TotalXP', `totaltargets` = '$newtotaltargets', `mistakes` = '$newtotalmistakes', `totalminutes` = '$newTotalMinutes', `totalseconds` = '$newTotalSeconds' WHERE `usersbase`.`UserName` = '$UserName'";
 
     $Result = mysqli_query($Connection,$sql);
-    
-    if($Difficulty == "Beginner"){
-        $preBeginnerHighest = $UserRow["beginnerhighest"];
-        $preBeginnerHighest = (int) $preBeginnerHighest;
-        if($XPGainedByUser > $preBeginnerHighest){
-            $sql = "UPDATE `usersbase` SET `beginnerhighest` = '$XPGainedByUser' WHERE `usersbase`.`UserName` = '$UserName'";
-            $Result = mysqli_query($Connection,$sql);
-        }
-    }
-    elseif ($Difficulty == "Intermediate"){
-        $preIntermediateHighest = $UserRow["intermediatehighest"];
-        $preIntermediateHighest = (int) $preIntermediateHighest;
-        if($XPGainedByUser > $preIntermediateHighest){
-            $sql = "UPDATE `usersbase` SET `intermediatehighest` = '$XPGainedByUser' WHERE `usersbase`.`UserName` = '$UserName'";
-            $Result = mysqli_query($Connection,$sql);
-        }
-    }
-    elseif ($Difficulty == "Expert"){
-        $preExpertHigest = $UserRow["experthighest"];
-        $preExpertHigest = (int) $preExpertHigest;
-        if($XPGainedByUser > $preExpertHigest){
-            $sql = "UPDATE `usersbase` SET `experthighest` = '$XPGainedByUser' WHERE `usersbase`.`UserName` = '$UserName'";
-            $Result = mysqli_query($Connection,$sql);
-        }
+
+    // making the difficulty highest word like cpmhighest
+    $difficultyhighest = strtolower($Difficulty) . "highest";
+    // echo $difficultyhighest;
+
+    // Updating if break the highest
+    $preDifficultyHighest = $UserRow[$difficultyhighest];
+    $preDifficultyHighest = (int) $preDifficultyHighest;
+    if($XPGainedByUser > $preDifficultyHighest){
+        $sql = "UPDATE `usersbase` SET `$difficultyhighest` = '$XPGainedByUser' WHERE `usersbase`.`UserName` = '$UserName'";
+        $Result = mysqli_query($Connection,$sql);
     }
 
     // echo var_dump($Result);

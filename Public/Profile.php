@@ -23,6 +23,7 @@
     $beginnerhighest = $Record["beginnerhighest"];
     $intermediatehighest = $Record["intermediatehighest"];
     $experthighest = $Record["experthighest"];
+    $cpmhighest = $Record["cpmhighest"];
     $TimeOfCreation = $Record["TimeOfCreation"];
 
     // echo $TimeOfCreation;
@@ -609,6 +610,10 @@
                         <td>Time required</td>
                         <td><?php echo "$totalminutes min $totalseconds seconds"; ?></td>
                     </tr>
+                    <tr>
+                        <td>Average time (second per target) </td>
+                        <td><?php if($totaltargets > 0){echo ceil(($totalminutes * 60 +  $totalseconds)/$totaltargets) . " seconds/target";} else {echo "Nil";} ?></td>
+                    </tr>
                 </tbody>
                 <thead>
                     <tr>
@@ -629,8 +634,13 @@
                         <td>Expert</td>
                         <td><?php echo $experthighest; ?></td>
                     </tr>
+                    <tr>
+                        <td>CPM speedtest</td>
+                        <td><?php echo $cpmhighest; ?></td>
+                    </tr>
                 </tbody>
             </table>
+            <p class="small text-center"><em>Note</em> : Average time is the combined average of time and targets in all levels. It may be more or less as you keep playing. The thing to consider in mind is to score higher and higher in the levels.</p>
             <hr>
         </div>
         <div id="account">
