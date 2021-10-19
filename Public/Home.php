@@ -97,13 +97,17 @@ if($XP < 1){
         }
 
         .Menu {
-            height: 87vh;
+            height: 90vh;
             min-width: 30vw;
             background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
         }
 
         .Info {
-            min-height: 50vh;
+            height: 100%;
             min-width: 30vw;
             background: rgba(0, 0, 0, 0.7);
             /* display: none; */
@@ -235,9 +239,11 @@ if($XP < 1){
             </div>
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
                <a href="cpmChallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
-                <button class="ChallengesOpts OptionsBtn my-1">Quick Response test
-                    <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
+               <?php if ($XP>=1500) { echo '<a href="MiniGame.php">'; } ?>
+                <button class="ChallengesOpts OptionsBtn my-1">Mini Game
+                    <?php if ($XP<1500) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
+                <?php if ($XP>=1500) { echo '</a>'; } ?>
                 <button class="ChallengesOpts OptionsBtn my-1">Experience Nostalgia
                     <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>

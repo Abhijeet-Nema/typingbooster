@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container,
+    .front,
+    .back {
+        width: 300px;
+        height: 400px;
+        margin: 1em auto;
+    }
+
+    .container {
+        /* perspective: 1000; */
+    }
+
+    .container:hover .flipper,
+    .conatiner.hover .flipper {
+        transform: rotateY(180deg);
+    }
+
+    .flipper {
+        transition: 1s;
+        transform-style: preserve-3d;
+        position: relative;
+    }
+
+    .front,
+    .back {
+        /* backface-visibility: hidden; */
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: cornsilk;
+        text-align: center;
+        box-shadow: -5px 5px 5px #aaa;
+        /* transform-origin: center; */
+    }
+
+    .front {
+        /* z-index: 2; */
+        transform: rotateY(0deg);
+        background: cornflowerblue;
+    }
+
+    .back {
+        transform: rotateY(180deg);
+        background: crimson;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div ontouchstart="this.classList.toggle('hover');" class="flipper">
+            <div class="front">
+                Front
+            </div>
+            <div class="back">
+                Back
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -67,11 +67,13 @@
             border-radius: 10px;
         }
 
+        .meterDiv {
+        display: none !important;
+        }
+
     }
 
     /* Media Query for display having width less than 700px ends here */
-
-
 
     .VirtualKeyboard {
         width: 30vw;
