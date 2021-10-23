@@ -29,6 +29,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $beginnerhighest = $UserRow["beginnerhighest"];
     $intermediatehighest = $UserRow["intermediatehighest"];
     $experthighest = $UserRow["experthighest"];
+    $cpmhighest = $UserRow["cpmhighest"];
+    $minigamehighest = $UserRow["minigamehighest"];
     $TimeOfCreation = $UserRow["TimeOfCreation"];
     
 
@@ -43,33 +45,35 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 
     if($rows == 0){
         // sql for inserting data in resetusers 
-        $sql = "INSERT INTO `resetusers` (`UserID`, `UserName`, `Password`, `XP`, `AvatarSrc`, `totaltargets`, `mistakes`, `totalminutes`, `totalseconds`, `beginnerhighest`, `intermediatehighest`, `experthighest`, `TimeOfCreation`) VALUES ('$UserID', '$UserName', '$Password', '$XP', '$AvatarSrc', '$totaltargets', '$mistakes', '$totalminutes', '$totalseconds', '$beginnerhighest', '$intermediatehighest', '$experthighest', '$TimeOfCreation')";
+        $sql = "INSERT INTO `resetusers` (`UserID`, `UserName`, `Password`, `XP`, `AvatarSrc`, `totaltargets`, `mistakes`, `totalminutes`, `totalseconds`, `beginnerhighest`, `intermediatehighest`, `experthighest` , `cpmhighest` , `minigamehighest`, `TimeOfCreation`) VALUES ('$UserID', '$UserName', '$Password', '$XP', '$AvatarSrc', '$totaltargets', '$mistakes', '$totalminutes', '$totalseconds', '$beginnerhighest', '$intermediatehighest', '$experthighest', '$cpmhighest', '$minigamehighest', '$TimeOfCreation')";
         
         $Result = mysqli_query($Connection,$sql);
     }
     else {
         // sql for udating
-        $sql ="UPDATE `resetusers` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '$XP', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '$totaltargets', `mistakes` = '$mistakes', `totalminutes` = '$totalminutes', `totalseconds` = '$totalseconds', `beginnerhighest` = '$beginnerhighest', `intermediatehighest` = '$intermediatehighest', `experthighest` = '$experthighest', `TimeOfCreation` = '$TimeOfCreation', `resestingtime` = CURRENT_TIME() WHERE `resetusers`.`UserName` = '$UserName'";
-
+        $sql ="UPDATE `resetusers` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '$XP', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '$totaltargets', `mistakes` = '$mistakes', `totalminutes` = '$totalminutes', `totalseconds` = '$totalseconds', `beginnerhighest` = '$beginnerhighest', `intermediatehighest` = '$intermediatehighest', `experthighest` = '$experthighest', `cpmhighest` = '$cpmhighest', `minigamehighest` = '$minigamehighest', `TimeOfCreation` = '$TimeOfCreation', `resetingtime` = CURRENT_TIME() WHERE `resetusers`.`UserName` = '$UserName'";
+        // $sql = "UPDATE `resetusers` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '$XP', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '$totaltargets', `mistakes` = '$mistakes', `totalminutes` = '$totalminutes', `totalseconds` = '$totalseconds', `beginnerhighest` = '$beginnerhighest', `intermediatehighest` = '$intermediatehighest', `experthighest` = '$experthighest', `cpmhighest` = '$cpmhighest', `minigamehighest` = '$minigamehighest', `TimeOfCreation` = '$TimeOfCreation' WHERE `resetusers`.`UserName` = '$UserName'";
         $Result = mysqli_query($Connection,$sql);
 
     }
 
+    // echo var_dump($Result);
+    
+
     // Resetting the account from usersbase
 
-    $sql ="UPDATE `usersbase` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '0', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '0', `mistakes` = '0', `totalminutes` = '0', `totalseconds` = '0', `beginnerhighest` = '0', `intermediatehighest` = '0', `experthighest` = '0' WHERE `usersbase`.`UserName` = '$UserName'";
+    $sql ="UPDATE `usersbase` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '0', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '0', `mistakes` = '0', `totalminutes` = '0', `totalseconds` = '0', `beginnerhighest` = '0', `intermediatehighest` = '0', `experthighest` = '0',`cpmhighest` = '0', `minigamehighest` = '0' WHERE `usersbase`.`UserName` = '$UserName'";
 
     $Result = mysqli_query($Connection,$sql);
-    header("Location: Profile.php");
-
+        header("Location: Profile.php");
     }
 
     elseif($requestAction == "delete"){
     //Sql for checking user already reset account or not
 
     // sql for inserting data in deletedusers 
-    $sql = "INSERT INTO `deletedusers` (`UserID`, `UserName`, `Password`, `XP`, `AvatarSrc`, `totaltargets`, `mistakes`, `totalminutes`, `totalseconds`, `beginnerhighest`, `intermediatehighest`, `experthighest`, `TimeOfCreation`) VALUES ('$UserID', '$UserName', '$Password', '$XP', '$AvatarSrc', '$totaltargets', '$mistakes', '$totalminutes', '$totalseconds', '$beginnerhighest', '$intermediatehighest', '$experthighest', '$TimeOfCreation')";
-        
+    $sql = "INSERT INTO `deletedusers` (`UserID`, `UserName`, `Password`, `XP`, `AvatarSrc`, `totaltargets`, `mistakes`, `totalminutes`, `totalseconds`, `beginnerhighest`, `intermediatehighest`, `experthighest` , `cpmhighest` , `minigamehighest`, `TimeOfCreation`) VALUES ('$UserID', '$UserName', '$Password', '$XP', '$AvatarSrc', '$totaltargets', '$mistakes', '$totalminutes', '$totalseconds', '$beginnerhighest', '$intermediatehighest', '$experthighest', '$cpmhighest', '$minigamehighest', '$TimeOfCreation')";
+  
     $Result = mysqli_query($Connection,$sql);
     
     // Deleting the account from usersbase

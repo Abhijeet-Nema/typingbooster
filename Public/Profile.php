@@ -24,6 +24,7 @@
     $intermediatehighest = $Record["intermediatehighest"];
     $experthighest = $Record["experthighest"];
     $cpmhighest = $Record["cpmhighest"];
+    $minigamehighest = $Record["minigamehighest"];
     $TimeOfCreation = $Record["TimeOfCreation"];
 
     // echo $TimeOfCreation;
@@ -637,6 +638,10 @@
                     <tr>
                         <td>CPM speedtest</td>
                         <td><?php echo $cpmhighest; ?></td>
+                    </tr>
+                    <tr>
+                        <td>Mini Game</td>
+                        <td><?php echo $minigamehighest; ?></td>
                     </tr>
                 </tbody>
             </table>

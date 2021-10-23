@@ -211,10 +211,28 @@ if($XP < 1){
 
     <!-- Navbar Here -->
     <?php require "../Components/_Navbar.php"; ?>
+    
+
+    <div id="alertBar" style="display: none;" class="fixed-top">
+        <svg xmlns="http://www.w3.org/2000/svg" style="display: none;"> 
+            <symbol id="info-fill" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" />
+            </symbol>
+        </svg>
+            <div class="alert alert-primary alert-dismissible fade show d-flex align-items-center" role="alert">
+                <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
+                    <use xlink:href="#info-fill" /> </svg>
+                <div>
+                    You need atleast 1500 XP to unlock this challenge. You currently have
+                    <?php echo $XP; ?> XP. Do practice enough to play this challenge.
+                    <button type="button" class="btn-close" onclick="alertBar.style.display = 'none'" aria-label="Close"></button>
+                </div>
+            </div>
+    </div>
 
     <div class="Main my-0">
         <div class="Menu">
-            <div class="logo mt-2">
+            <div class="logo mt-2 p-4">
                 <img src="../Img/Logo_1.png" alt="">
             </div>
             <div id="MenuOptions" class="SubMenu MenuOptions my-4">
@@ -222,8 +240,8 @@ if($XP < 1){
                     class="OptionsBtn my-1">Training</button>
                 <button id="ChallenegesOpt" onclick="ShowOptMenu('ChallengesMenu',this.id)"
                     class="OptionsBtn my-1">Challenges</button>
-                   <a href="Profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
-                   <a href="ContactUs.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
+                <a href="Profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
+                <a href="ContactUs.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
                 <a href="LogOut.php"><button class="OptionsBtn my-1">Exit</button></a>
             </div>
             <div id="TrainingMenu" class="SubMenu Training my-4">
@@ -231,22 +249,26 @@ if($XP < 1){
                 <button class="DiffOpts OptionsBtn my-1">Intermediate</button>
                 <button class="DiffOpts OptionsBtn my-1">Expert</button>
                 <button id="CLoseTrainingMenu" onclick="ShowOptMenu('MenuOptions',this.id)"
-                    class="OptionsBtn my-1">&#8592
-                    Back</button>
+                    class="OptionsBtn my-1">&#8592 Back</button>
                 <form id="difficultyForm" action="Start.php" method="POST">
                     <input type="hidden" id="DifficultySelected" name="DifficultySelected">
                 </form>
             </div>
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
-               <a href="cpmChallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
-               <?php if ($XP>=1500) { echo '<a href="MiniGame.php">'; } ?>
-                <button class="ChallengesOpts OptionsBtn my-1">Mini Game
+                <a href="cpmChallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
+
+                <?php if ($XP>=1500) { echo '<a href="MiniGame.php">'; } ?>
+                <button id="minigamebtn" class="ChallengesOpts OptionsBtn my-1">Mini Game
                     <?php if ($XP<1500) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
                 <?php if ($XP>=1500) { echo '</a>'; } ?>
-                <button class="ChallengesOpts OptionsBtn my-1">Experience Nostalgia
+
+                <?php if ($XP>=1500) { echo '<a href="NostalgicQuiz.php">'; } ?>
+                <button id="nostalgicquizbtn" class="ChallengesOpts OptionsBtn my-1">Nostalgic Quiz
                     <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
+                <?php if ($XP>=1500) { echo '</a>'; } ?>
+
                 <button id="CLoseChallenegsMenu" onclick="ShowOptMenu('MenuOptions',this.id)"
                     class="OptionsBtn my-1">&#8592
                     Back</button>
@@ -278,6 +300,25 @@ if($XP < 1){
     let DifficultySelected = document.getElementById("DifficultySelected");
     let difficultyForm = document.getElementById("difficultyForm");
     let Info = document.getElementById("Info");
+    let minigamebtn = document.getElementById("minigamebtn");
+    let nostalgicquizbtn = document.getElementById("nostalgicquizbtn");
+    let alertBar = document.getElementById("alertBar");
+
+    <?php
+        if($XP < 1500){
+            echo "
+            minigamebtn.addEventListener('click', () => {
+                alertBar.style.display = 'block';
+            })
+
+            nostalgicquizbtn.addEventListener('click', () => {
+                alertBar.style.display = 'block';
+            })
+            ";
+        }
+    ?>
+
+    
 
     function ShowOptMenu(ShowEleId, HideEleId) {
         setTimeout(() => {
@@ -341,8 +382,7 @@ if($XP < 1){
         <hr>
             `;
                 Info.innerHTML = AppendHTML;
-            }
-            else if (e.target.innerText === "Report/Contact Us") {
+            } else if (e.target.innerText === "Report/Contact Us") {
                 AppendHTML = `<p style="font-family:emoji; text-decoration: underline; font-size:25px;" class="text-center my-3 p-2"> Report/Contact Us </p>
                 <div class="list-group-item list-group-item-primary my-3">
                 <p style="font-family:monospace; font-size:18px;" class="my-1 p-2"> Contact us, Report Bugs and Glitches you found. </p>
@@ -354,9 +394,16 @@ if($XP < 1){
                 `;
                 Info.innerHTML = AppendHTML;
 
-            }
-            else if (e.target.innerText === "My Profile") {
-                AppendHTML = `<p style="font-size:20px;" class="my-2 p-2"> Manage Profile. Update Avatar and password. Check your progress in the My Profile section.  </p>
+            } else if (e.target.innerText === "My Profile") {
+                AppendHTML = `<p class="headInfo my-2 p-2"> Manage Profile. Update Avatar and password. Check your progress in the My Profile section.  </p>
+                <hr>
+                `;
+                Info.innerHTML = AppendHTML;
+
+            } else if (e.target.innerText === "Challenges") {
+                AppendHTML = `<p class="headInfo my-2 p-2"> Check how fast can you write characters, what's your characters per minute speed. Improve your speed with CPM speedtest </p>
+                <p class="headInfo my-2 p-2"> Feeling bored ? Play the Mini Game and try something different.  </p>
+                <p class="headInfo my-2 p-2"> Typed so much on keyboard ? Let's try something Nostalgic and take the Nostalgic Quiz😉  </p>
                 <hr>
                 `;
                 Info.innerHTML = AppendHTML;
