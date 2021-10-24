@@ -1,7 +1,7 @@
 <?php
 $ServerName = "localhost";
-$User = "root";
-$Password = "";
+$User = "typingbooster";
+$Password = "neetu@phpmyadmin";
 $Database = "typingbooster";
 
 $Connection = mysqli_connect($ServerName,$User,$Password,$Database);
