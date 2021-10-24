@@ -2,7 +2,7 @@
     $Err = false;
     session_start();
     if(isset($_SESSION["loggedIn"])){
-        header("location: Home.php");
+        header("location: index.php");
     }
 ?>
 <!doctype html>

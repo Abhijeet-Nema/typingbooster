@@ -2,7 +2,7 @@
     $Err = false;
     session_start();
     if(isset($_SESSION["loggedIn"])){
-        header("location: Home.php");
+        header("location: index.php");
     }
 ?>
 <!doctype html>
@@ -212,7 +212,7 @@
             $_SESSION["UserName"] = $UserNameInDb;
             $_SESSION["AvatarSrc"] = $AvatarSrc;
             $_SESSION["loggedIn"] = true;
-           header("location: Home.php");
+           header("location: index.php");
              }
         }
     }

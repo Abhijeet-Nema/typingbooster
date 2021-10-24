@@ -5,7 +5,7 @@
     //  echo $DifficultySelected;
  }
  else {
-     header("location: Home.php");
+     header("location: index.php");
  }
 ?>
 <!DOCTYPE html>
@@ -433,7 +433,7 @@
             <input type="hidden" id="minutesTaken" name="minutesTaken">
             <input type="hidden" id="secondsTaken" name="secondsTaken">
             <input type="hidden" id="targetsDone" name="targetsDone">
-            <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>
+            <button type="submit" class="btn btn-primary">Accept & Continue to index</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>

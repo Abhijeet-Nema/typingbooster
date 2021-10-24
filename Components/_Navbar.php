@@ -22,7 +22,7 @@ if (!isset($_SESSION["loggedIn"])) {
 
 echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container-fluid">
-    <a class="navbar-brand" href="Home.php">
+    <a class="navbar-brand" href="index.php">
    <span class="mx-2"><img style="border-radius: 50%;" class="LogoTitle" src="../Img/Logo.jpg" width="40px" alt=""></span> <em>Typing Booster</em></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -30,7 +30,7 @@ echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="Home.php">Home/Menu</a>
+          <a class="nav-link active" aria-current="page" href="index.php">index/Menu</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">

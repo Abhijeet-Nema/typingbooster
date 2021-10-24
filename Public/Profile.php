@@ -529,7 +529,7 @@
             <a href="#passwords" class="tilesItems tileNotSelected">Passwords </a>
             <a href="#stats" class="tilesItems tileNotSelected">Stats </a>
             <a href="#account" class="tilesItems tileNotSelected">Account </a>
-            <a href="Home.php" class="tilesItems tileNotSelected">Exit</a>
+            <a href="index.php" class="tilesItems tileNotSelected">Exit</a>
         </div>
 
         <div class="detailSection">

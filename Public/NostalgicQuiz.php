@@ -374,7 +374,7 @@
         <form action="UpdateXP.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
-            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to Home</button>
+            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to index</button>
         </form>
     </div> -->
 

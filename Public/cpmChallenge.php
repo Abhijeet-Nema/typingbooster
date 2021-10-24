@@ -484,7 +484,7 @@
         <form action="UpdateXP.php" method="POST">
             <input type="hidden" name="Difficulty" value="cpm">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
-            <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>
+            <button type="submit" class="btn btn-primary">Accept & Continue to index</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>
