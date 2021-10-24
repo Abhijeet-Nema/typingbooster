@@ -233,7 +233,7 @@ if($XP < 1){
     <div class="Main my-0">
         <div class="Menu">
             <div class="logo mt-2 p-1">
-                <img style="border-radius: 2px;" src="../Img/Logo.jpg" alt="">
+                <img style="border-radius: 2px;" src="/Img/logo.jpg" alt="">
             </div>
             <div id="MenuOptions" class="SubMenu MenuOptions my-4">
                 <button id="TrainingOpt" onclick="ShowOptMenu('TrainingMenu',this.id)"
