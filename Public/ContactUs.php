@@ -40,7 +40,7 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
     /* Media Queries Ends here*/
 
     .mainContainer {
-        background: rgba(0, 0, 0, 0.432);
+        background: rgba(0, 0, 0, .75);
         color: azure;
         padding: 12px 35px;
         height: max-content;
@@ -225,7 +225,7 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
             </select>
 
             <label class="mt-2" for="Description">Describe in brief</label>
-            <textarea class="form-control my-2 inputs" placeholder="Write the description here." id="Description"
+            <textarea class="form-control my-2 inputs" placeholder="Write the description here" id="Description"
                 name="Description" style="height: 120px"></textarea>
             <div id="info" class="small">
                 *All the fields are equired to be filled!

@@ -23,7 +23,7 @@ if (!isset($_SESSION["loggedIn"])) {
 echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container-fluid">
     <a class="navbar-brand" href="Home.php">
-   <span class="mx-2"><img class="LogoTitle" src="../Img/Logo_1.png" width="40px" alt=""></span> <em>Typing Booster</em></a>
+   <span class="mx-2"><img style="border-radius: 50%;" class="LogoTitle" src="../Img/Logo.jpg" width="40px" alt=""></span> <em>Typing Booster</em></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>

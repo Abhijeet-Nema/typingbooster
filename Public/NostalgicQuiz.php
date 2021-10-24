@@ -18,7 +18,7 @@
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
     <link rel="stylesheet" href="style.css">
     <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo_1.png" />
+    <link rel="icon" href="../Img/Logo.jpg" />
     <title>Nostalgic Quiz</title>
     <style>
         @media (max-width: 800px){
@@ -287,7 +287,7 @@
         <div id="screen">
             <div class="recieverBar">
                 <i style="color: white; font-size;" class='fas fa-arrow-left'></i>
-                <img style="border-radius: 50%;" class="mx-2" src="../Img/dp.png" height="22px" alt="dp">
+                <img style="border-radius: 50%;" class="mx-2" src="../Img/dp.jpg" height="24px" alt="dp">
                 <div style="color: white; height: 100%; display: flex; flex-direction: column; justify-content: center; width: 77%;">
                     <span style="font-size: 12px; font-weight: 620;">Abhijeet Nema</span>
                     <span id="topStatus" style="font-size: 8px;">online</span>
@@ -426,7 +426,7 @@ while(questionDone.includes(QuestionsArr[randInd])){
 let combinedQuestion = QuestionsArr[randInd].split(":");
 questionDone.push(QuestionsArr[randInd]);
 
-let question = combinedQuestion[0].toLowerCase();
+let question = "Q. " + combinedQuestion[0].toLowerCase();
 let optionA = combinedQuestion[1].toLowerCase();;
 let optionB = combinedQuestion[2].toLowerCase();
 let optionC = combinedQuestion[3].toLowerCase();
@@ -656,7 +656,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                         combinedQuestion = QuestionsArr[randInd].split(":");
                         questionDone.push(QuestionsArr[randInd]);
 
-                        question = combinedQuestion[0].toLowerCase();
+                        question = "Q. " + combinedQuestion[0].toLowerCase();
                         optionA = combinedQuestion[1].toLowerCase();;
                         optionB = combinedQuestion[2].toLowerCase();
                         optionC = combinedQuestion[3].toLowerCase();
@@ -782,7 +782,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                         combinedQuestion = QuestionsArr[randInd].split(":");
                         questionDone.push(QuestionsArr[randInd]);
 
-                        question = combinedQuestion[0].toLowerCase();
+                        question = "Q. " + combinedQuestion[0].toLowerCase();
                         optionA = combinedQuestion[1].toLowerCase();;
                         optionB = combinedQuestion[2].toLowerCase();
                         optionC = combinedQuestion[3].toLowerCase();

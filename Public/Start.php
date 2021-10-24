@@ -20,7 +20,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo_1.png" />
+    <link rel="icon" href="../Img/Logo.jpg" />
     <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=WindSong:wght@500&display=swap"
         rel="stylesheet">
     <title>Start Your Game -

@@ -36,7 +36,7 @@ if($XP < 1){
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Basic&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo_1.png" />
+    <link rel="icon" href="../Img/Logo.jpg" />
     <title>Home</title>
     <style>
         * {
@@ -121,7 +121,7 @@ if($XP < 1){
         }
 
         .logo img {
-            height: 30vh;
+            height: 33vh;
             /* border-radius: 50%; */
         }
 
@@ -232,8 +232,8 @@ if($XP < 1){
 
     <div class="Main my-0">
         <div class="Menu">
-            <div class="logo mt-2 p-4">
-                <img src="../Img/Logo_1.png" alt="">
+            <div class="logo mt-2 p-1">
+                <img style="border-radius: 2px;" src="../Img/Logo.jpg" alt="">
             </div>
             <div id="MenuOptions" class="SubMenu MenuOptions my-4">
                 <button id="TrainingOpt" onclick="ShowOptMenu('TrainingMenu',this.id)"
