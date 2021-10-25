@@ -208,7 +208,7 @@
         <p style="font-size: 17px;">Tiles opened : <span id="tilesOpenedCount"> </span></p>
         <hr>
         <p style="font-size: 17px;">XP earned : <span id="XPGained"> </span></p>
-        <form action="UpdateXP.php" method="POST">
+        <form action="updatexp.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to Home</button>
@@ -264,7 +264,7 @@
         <p style="font-size: 17px;">Tiles opened : <span id="tilesOpenedCount"> </span></p>
         <hr>
         <p style="font-size: 17px;">XP earned : <span id="XPGained"> </span></p>
-        <form action="UpdateXP.php" method="POST">
+        <form action="updatexp.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to Home</button>

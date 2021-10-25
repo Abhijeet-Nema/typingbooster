@@ -3,7 +3,7 @@ session_start();
 
 $LoggedIn = false;
 if (!isset($_SESSION["loggedIn"])) {
-   echo "<script> location.href = 'Login.php'; </script>";
+   echo "<script> location.href = 'login.php'; </script>";
 }
 
 if($_SERVER["REQUEST_METHOD"] == "POST"){
@@ -143,7 +143,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
         $Result = mysqli_query($Connection,$sql);
     }
     // session_destroy();
-    header("Location: Start.php");
+    header("Location: index.php");
 }
 
 ?>

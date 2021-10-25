@@ -481,7 +481,7 @@
         <p style="font-size: 17px;"><span id="Tip"> </span></p>
         <hr>
         <p style="font-size: 17px;">XP earned : <span id="XPGained"> </span></p>
-        <form action="UpdateXP.php" method="POST">
+        <form action="updatexp.php" method="POST">
             <input type="hidden" name="Difficulty" value="cpm">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>

@@ -1,7 +1,7 @@
 <?php
 $LoggedIn = false;
 if (!isset($_SESSION["loggedIn"])) {
-   echo "<script> location.href = 'Login.php'; </script>";
+   echo "<script> location.href = 'login.php'; </script>";
 }
 
   $LoggedIn = true;
@@ -42,14 +42,14 @@ echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <li class="dropdown-item px-4 my-1">XP Earned : <strong> '.$XP.' </strong> </li>
             <li class="dropdown-item px-4 my-1">My UID : '.$UserID.' <small> (for account recovery) </small> </li>
             <li><hr class="dropdown-divider"></li>
-            <li><a href="Profile.php"><button style="width: 100%;" class="btn btn-outline-warning">Manage Profile</button></a></li>
+            <li><a href="profile.php"><button style="width: 100%;" class="btn btn-outline-warning">Manage Profile</button></a></li>
           </ul>
         </li>
          <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="ContactUs.php">Report/Contact Us</a>
+          <a class="nav-link active" aria-current="page" href="contactus.php">Report/Contact Us</a>
         </li>
         <li class="nav-item">
-        <a class="link" href="Logout.php"><button class="btn btn-outline-light">Log Out</button></a>
+        <a class="link" href="logout.php"><button class="btn btn-outline-light">Log Out</button></a>
         </li>
       </ul>
         <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->

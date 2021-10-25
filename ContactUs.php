@@ -35,6 +35,11 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
             padding: 10px;
             font-size: 25px !important;
         }
+        .mainContainer {
+            height: max-content;
+            width: 100% !important;
+            padding-bottom: 22px !important;
+      }
     }
 
     /* Media Queries Ends here*/

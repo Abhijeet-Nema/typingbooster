@@ -103,7 +103,7 @@ if($XP < 1){
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: space-around;
+            justify-content: space-evenly;
         }
 
         .Info {
@@ -117,7 +117,7 @@ if($XP < 1){
 
         .logo {
             width: max-content;
-            margin: auto;
+            margin: 0px auto;
         }
 
         .logo img {
@@ -235,14 +235,14 @@ if($XP < 1){
             <div class="logo mt-2 p-1">
                 <img style="border-radius: 2px;" src="Img/logo.jpg" alt="">
             </div>
-            <div id="MenuOptions" class="SubMenu MenuOptions my-4">
+            <div id="MenuOptions" class="SubMenu MenuOptions my-1">
                 <button id="TrainingOpt" onclick="ShowOptMenu('TrainingMenu',this.id)"
                     class="OptionsBtn my-1">Training</button>
                 <button id="ChallenegesOpt" onclick="ShowOptMenu('ChallengesMenu',this.id)"
                     class="OptionsBtn my-1">Challenges</button>
-                <a href="Profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
-                <a href="ContactUs.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
-                <a href="LogOut.php"><button class="OptionsBtn my-1">Exit</button></a>
+                <a href="profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
+                <a href="contactus.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
+                <a href="logout.php"><button class="OptionsBtn my-1">Exit</button></a>
             </div>
             <div id="TrainingMenu" class="SubMenu Training my-4">
                 <button class="DiffOpts OptionsBtn my-1">Beginner</button>
@@ -250,20 +250,20 @@ if($XP < 1){
                 <button class="DiffOpts OptionsBtn my-1">Expert</button>
                 <button id="CLoseTrainingMenu" onclick="ShowOptMenu('MenuOptions',this.id)"
                     class="OptionsBtn my-1">&#8592 Back</button>
-                <form id="difficultyForm" action="Start.php" method="POST">
+                <form id="difficultyForm" action="start.php" method="POST">
                     <input type="hidden" id="DifficultySelected" name="DifficultySelected">
                 </form>
             </div>
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
-                <a href="cpmChallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
+                <a href="cpmchallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
 
-                <?php if ($XP>=1500) { echo '<a href="MiniGame.php">'; } ?>
+                <?php if ($XP>=1500) { echo '<a href="minigame.php">'; } ?>
                 <button id="minigamebtn" class="ChallengesOpts OptionsBtn my-1">Mini Game
                     <?php if ($XP<1500) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
                 <?php if ($XP>=1500) { echo '</a>'; } ?>
 
-                <?php if ($XP>=1500) { echo '<a href="NostalgicQuiz.php">'; } ?>
+                <?php if ($XP>=1500) { echo '<a href="nostalgicquiz.php">'; } ?>
                 <button id="nostalgicquizbtn" class="ChallengesOpts OptionsBtn my-1">Nostalgic Quiz
                     <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>

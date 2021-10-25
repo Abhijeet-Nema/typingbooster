@@ -231,11 +231,11 @@
                     class="Eyes"><i class="fa fa-eye"></i></span>
             </div>
             <?php if($Err == "Invalid Password"){ echo '<div class="Alert Small"><i class="fas fa-exclamation-circle" style="font-size:13px;color:red"></i> '.$Err.'</div>'; }  ?>
-            <div class="mt-2"><a href="ForgotPassword.php">Forgot Password (UID)</a></div>
-            <div class="mt-2"><a href="ContactUs.php">Facing trouble / Contact us</a></div>
+            <div class="mt-2"><a href="forgotpassword.php">Forgot Password (UID)</a></div>
+            <div class="mt-2"><a href="contactus.php">Facing trouble / Contact us</a></div>
             <div class="mt-3 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Login</button>
-                <span><a href="SignUp.php">Don't have an account/Sign up</a></span>
+                <span><a href="signup.php">Register for a free account/Sign up</a></span>
             </div>
         </form>
     </div>

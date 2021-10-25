@@ -3,7 +3,7 @@ session_start();
 
 $LoggedIn = false;
 if (!isset($_SESSION["loggedIn"])) {
-   echo "<script> location.href = 'Login.php'; </script>";
+   echo "<script> location.href = 'login.php'; </script>";
 }
 
 
@@ -65,7 +65,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $sql ="UPDATE `usersbase` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '0', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '0', `mistakes` = '0', `totalminutes` = '0', `totalseconds` = '0', `beginnerhighest` = '0', `intermediatehighest` = '0', `experthighest` = '0',`cpmhighest` = '0', `minigamehighest` = '0' WHERE `usersbase`.`UserName` = '$UserName'";
 
     $Result = mysqli_query($Connection,$sql);
-        header("Location: Profile.php");
+        header("Location: profile.php");
     }
 
     elseif($requestAction == "delete"){
@@ -80,7 +80,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $sql ="DELETE FROM `usersbase` WHERE `usersbase`.`UserName` = '$UserName'";
 
     $Result = mysqli_query($Connection,$sql);
-    header("Location: LogOut.php");
+    header("Location: logout.php");
     }
 
 }

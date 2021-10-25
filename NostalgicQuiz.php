@@ -24,9 +24,11 @@
     <style>
         @media (max-width: 800px){
             .structure {
-                   height: 84vh !important;
-                    width: 80% !important;
-                    margin-top: 0 !important;
+                   height: 75.5vh !important;
+                    width: 68% !important;
+                    margin-top: 5px !important;
+                    padding: 18px 11px !important;
+
             }
         }
         .structure{
@@ -372,7 +374,7 @@
         <p style="font-size: 17px;">Tiles opened : <span id="tilesOpenedCount"> </span></p>
         <hr>
         <p style="font-size: 17px;">XP earned : <span id="XPGained"> </span></p>
-        <form action="UpdateXP.php" method="POST">
+        <form action="updatexp.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to index</button>

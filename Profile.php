@@ -3,7 +3,7 @@
     session_start();
     // echo var_dump($_SESSION["loggedIn"]);
     if (!isset($_SESSION["loggedIn"])) {
-        header("Location: Login.php");
+        header("Location: login.php");
     }
     $UserName = $_SESSION["UserName"];
     // $AvatarSrc = $_SESSION["AvatarSrc"];
@@ -514,7 +514,7 @@
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <form action="reset_delete_Account.php" method="POST">
+        <form action="reset_delete_account.php" method="POST">
         <input id="actionRequestInput" type="hidden" name="action" value="">
         <button type="submit" class="btn btn-primary">Confrim</button>
         </form>

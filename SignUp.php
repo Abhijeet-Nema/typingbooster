@@ -318,7 +318,7 @@
             <?php if($Err){ echo '<span class="mt-2 Alert">*All Feilds are required to be properly filled</span>';}?>
             <div class="mt-2 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Sign up</button>
-                <span><a href="Login.php">Login to your existing account</a></span>
+                <span><a href="login.php">Login to your existing account</a></span>
             </div>
         </form>
     </div>

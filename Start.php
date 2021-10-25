@@ -426,7 +426,7 @@
         <p>Time taken : <span id="TimeTaken"> </span></p>
         <hr>
         <p>XP earned : <span id="XPGained"> </span></p>
-        <form action="UpdateXP.php" method="POST">
+        <form action="updatexp.php" method="POST">
             <input type="hidden" name="Difficulty" value="<?php echo $DifficultySelected; ?>">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
             <input type="hidden" id="mistakesDone" name="mistakesDone">
