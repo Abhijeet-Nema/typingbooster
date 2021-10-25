@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php"; 
+<?php require "Components/_DbConnection.php"; 
  session_start();
  $UserName = $_SESSION["UserName"];
 ?>
@@ -17,8 +17,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Basic&display=swap" rel="stylesheet">
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
     <link rel="stylesheet" href="style.css">
-    <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo.jpg" />
+    <?php require "Components/_Bootstrap.php"; ?>
+    <link rel="icon" href="Img/Logo.jpg" />
     <title>Nostalgic Quiz</title>
     <style>
         @media (max-width: 800px){
@@ -280,14 +280,14 @@
 
 <body>
     <!-- Navbar Here -->
-    <?php require "../Components/_Navbar.php"; ?>
+    <?php require "Components/_Navbar.php"; ?>
 
     <div class="structure container">
         <div class="brand"></div>
         <div id="screen">
             <div class="recieverBar">
                 <i style="color: white; font-size;" class='fas fa-arrow-left'></i>
-                <img style="border-radius: 50%;" class="mx-2" src="../Img/dp.jpg" height="24px" alt="dp">
+                <img style="border-radius: 50%;" class="mx-2" src="Img/dp.jpg" height="24px" alt="dp">
                 <div style="color: white; height: 100%; display: flex; flex-direction: column; justify-content: center; width: 77%;">
                     <span style="font-size: 12px; font-weight: 620;">Abhijeet Nema</span>
                     <span id="topStatus" style="font-size: 8px;">online</span>
@@ -379,7 +379,7 @@
     </div> -->
 
     <!-- Footer Here  -->
-    <?php require "../Components/_Footer.php"; ?>
+    <?php require "Components/_Footer.php"; ?>
 </body>
 
 <script>

@@ -8,7 +8,7 @@ if (!isset($_SESSION["loggedIn"])) {
 
 
 if($_SERVER["REQUEST_METHOD"] == "POST"){
-    require "../Components/_DbConnection.php"; 
+    require "Components/_DbConnection.php"; 
     $UserName = $_SESSION["UserName"];
     $requestAction = $_POST["action"];
 

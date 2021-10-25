@@ -7,7 +7,7 @@ if (!isset($_SESSION["loggedIn"])) {
 }
 
 if($_SERVER["REQUEST_METHOD"] == "POST"){
-    require "../Components/_DbConnection.php"; 
+    require "Components/_DbConnection.php"; 
 
     if(isset($_POST["Difficulty"])){
         $Difficulty = $_POST["Difficulty"];

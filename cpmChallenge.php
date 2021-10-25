@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php"; 
+<?php require "Components/_DbConnection.php"; 
  session_start();
 ?>
 
@@ -14,8 +14,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo.jpg" />
+    <?php require "Components/_Bootstrap.php"; ?>
+    <link rel="icon" href="Img/Logo.jpg" />
     <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=WindSong:wght@500&display=swap"
         rel="stylesheet">
     <title>Start Your Game - CPM speedtest</title>
@@ -369,10 +369,10 @@
 
 <body>
     <!-- Navbar Here -->
-    <?php require "../Components/_Navbar.php"; ?>
+    <?php require "Components/_Navbar.php"; ?>
 
     <div class="meterDiv">
-            <img style="border-radius: 50%;" id="meter" src="../Img/speedometer.jpg" alt="">
+            <img style="border-radius: 50%;" id="meter" src="Img/speedometer.jpg" alt="">
             <div id="hand"></div>
     </div>
 
@@ -484,11 +484,11 @@
         <form action="UpdateXP.php" method="POST">
             <input type="hidden" name="Difficulty" value="cpm">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
-            <button type="submit" class="btn btn-primary">Accept & Continue to index</button>
+            <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>
-    <?php require "../Components/_Footer.php"; ?>
+    <?php require "Components/_Footer.php"; ?>
 </body>
 
 <script>

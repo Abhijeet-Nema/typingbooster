@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php"; 
+<?php require "Components/_DbConnection.php"; 
  session_start();
 ?>
 
@@ -15,8 +15,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Basic&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo.jpg" />
+    <?php require "Components/_Bootstrap.php"; ?>
+    <link rel="icon" href="Img/Logo.jpg" />
     <title>Mini Game</title>
     <style>
         @media (max-width:800px){
@@ -183,14 +183,14 @@
   
     <div id="status">Tiles opened : <span id="tileCountBar">0</span></div>
     <!-- Navbar Here -->
-    <?php require "../Components/_Navbar.php"; ?>
+    <?php require "Components/_Navbar.php"; ?>
 
     <div class="mainContainer">
         <div id="gridOfCards" class="gridOfCards">
 
             <!-- <div class="toFlip">
                 <div class="cardFace">
-                    <img src="../Img/questionmark2.png" width="50px" alt="">
+                    <img src="Img/questionmark2.png" width="50px" alt="">
                 </div>
                 <div class="valueFace">
                     H
@@ -211,13 +211,13 @@
         <form action="UpdateXP.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
-            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to index</button>
+            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to Home</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>
 
     <!-- Footer Here  -->
-    <?php require "../Components/_Footer.php"; ?>
+    <?php require "Components/_Footer.php"; ?>
 </body>
 
 <script>
@@ -233,7 +233,7 @@
     let SecondOccurence;
     let openedCards = 0;
     let lastOpenTile;
-    let Correct_Answer = new Audio("../Sounds/Correct_Answer.mp3");
+    let Correct_Answer = new Audio("Sounds/Correct_Answer.mp3");
     let rightTiles = 0;
     
     resultModal.innerHTML = `
@@ -267,7 +267,7 @@
         <form action="UpdateXP.php" method="POST">
             <input type="hidden" name="Difficulty" value="minigame">
             <input type="hidden" id="XPGainedByUser" name="XPGainedByUser">
-            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to index</button>
+            <button type="submit" style="width : 100%;" class="btn btn-primary d-block">Accept & Continue to Home</button>
         </form>
         `;
         let XPGained = document.getElementById("XPGained");
@@ -280,7 +280,7 @@
         gridOfCards.innerHTML += `
             <div class="toFlip">
                 <div class="cardFace">
-                    <img class="queMark" src="../Img/questionmark2.png" alt="">
+                    <img class="queMark" src="Img/questionmark2.png" alt="">
                 </div>
                 <div class="valueFace">
                     

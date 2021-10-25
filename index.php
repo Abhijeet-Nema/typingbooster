@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php"; 
+<?php require "Components/_DbConnection.php"; 
  session_start();
  $FirstSignUp = false;
  $UserName = $_SESSION["UserName"];
@@ -35,9 +35,9 @@ if($XP < 1){
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Basic&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo.jpg" />
-    <title>index</title>
+    <?php require "Components/_Bootstrap.php"; ?>
+    <link rel="icon" href="Img/Logo.jpg" />
+    <title>Home</title>
     <style>
         * {
             margin: 0;
@@ -202,7 +202,7 @@ if($XP < 1){
         $Result = mysqli_query($Connection,$sql);
         echo '
          <div id="SignUpBonusCont">
-            <img class="Banner" src="../Img/Bonus.png" alt="Banner">
+            <img class="Banner" src="Img/Bonus.png" alt="Banner">
             <button id="AcceptBonusBtn" class="btn btn-dark"><a href="'.$_SERVER["PHP_SELF"].'">Accept & Close</a></button>
          </div>
         ';
@@ -210,7 +210,7 @@ if($XP < 1){
     ?>
 
     <!-- Navbar Here -->
-    <?php require "../Components/_Navbar.php"; ?>
+    <?php require "Components/_Navbar.php"; ?>
     
 
     <div id="alertBar" style="display: none;" class="fixed-top">
@@ -233,7 +233,7 @@ if($XP < 1){
     <div class="Main my-0">
         <div class="Menu">
             <div class="logo mt-2 p-1">
-                <img style="border-radius: 2px;" src="/Img/logo.jpg" alt="">
+                <img style="border-radius: 2px;" src="Img/logo.jpg" alt="">
             </div>
             <div id="MenuOptions" class="SubMenu MenuOptions my-4">
                 <button id="TrainingOpt" onclick="ShowOptMenu('TrainingMenu',this.id)"
@@ -291,7 +291,7 @@ if($XP < 1){
     </div>
 
     <!-- Footer Here  -->
-    <?php require "../Components/_Footer.php"; ?>
+    <?php require "Components/_Footer.php"; ?>
 </body>
 <script>
     // Grabbing the Elements 

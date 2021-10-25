@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php"; 
+<?php require "Components/_DbConnection.php"; 
  session_start();
  if(isset($_POST["DifficultySelected"])){
      $DifficultySelected = $_POST["DifficultySelected"];
@@ -19,8 +19,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <?php require "../Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="../Img/Logo.jpg" />
+    <?php require "Components/_Bootstrap.php"; ?>
+    <link rel="icon" href="Img/Logo.jpg" />
     <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=WindSong:wght@500&display=swap"
         rel="stylesheet">
     <title>Start Your Game -
@@ -312,7 +312,7 @@
 
 <body>
     <!-- Navbar Here -->
-    <?php require "../Components/_Navbar.php"; ?>
+    <?php require "Components/_Navbar.php"; ?>
 
     <!-- <div id="Status">
         <div> Time remaining - <span id="Time">1:00</span> </div>
@@ -433,11 +433,11 @@
             <input type="hidden" id="minutesTaken" name="minutesTaken">
             <input type="hidden" id="secondsTaken" name="secondsTaken">
             <input type="hidden" id="targetsDone" name="targetsDone">
-            <button type="submit" class="btn btn-primary">Accept & Continue to index</button>
+            <button type="submit" class="btn btn-primary">Accept & Continue to Home</button>
         </form>
         <!-- <button class="btn btn-primary">Play Again</button> -->
     </div>
-    <?php require "../Components/_Footer.php"; ?>
+    <?php require "Components/_Footer.php"; ?>
 </body>
 <script>
 // Grabbing the DOM elements
@@ -449,8 +449,8 @@ let startBtn = document.getElementById("startBtn");
 let Min = document.getElementById("Min");
 let Sec = document.getElementById("Sec");
 let Target = document.getElementById("Target");
-let Wrong_Answer = new Audio("../Sounds/Wrong_Answer.mp3");
-let Correct_Answer = new Audio("../Sounds/Correct_Answer.mp3");
+let Wrong_Answer = new Audio("Sounds/Wrong_Answer.mp3");
+let Correct_Answer = new Audio("Sounds/Correct_Answer.mp3");
 let Words;
 let WordsDone = [];
 let rightCount = 0;

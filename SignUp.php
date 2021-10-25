@@ -1,4 +1,4 @@
-<?php require "../Components/_DbConnection.php";
+<?php require "Components/_DbConnection.php";
     $Err = false;
     $AccCreated = false;
     session_start();
@@ -16,7 +16,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
-     <link rel="icon" href="../Img/Logo.jpg" />
+     <link rel="icon" href="Img/Logo.jpg" />
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
@@ -302,15 +302,15 @@
             <div class="AvatarsCon mt-3">
                 <span> Choose Your Avatar -</span>
                 <div class="Avatars">
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_1.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_1.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_2.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_2.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_3.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Gril_4.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_4.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_3.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_5.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Gril_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_5.jpg" alt="Avatars"></div>
                     <input type="hidden" id="AvatarSrc" name="AvatarSrc">
                 </div>
             </div>

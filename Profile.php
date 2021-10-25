@@ -1,5 +1,5 @@
 <?php
-    require "../Components/_DbConnection.php";
+    require "Components/_DbConnection.php";
     session_start();
     // echo var_dump($_SESSION["loggedIn"]);
     if (!isset($_SESSION["loggedIn"])) {
@@ -42,14 +42,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="../Img/Logo.jpg" />
+    <link rel="icon" href="Img/Logo.jpg" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
     <!-- Including _Bootstrap.php  -->
-    <?php include "../Components/_Bootstrap.php"; ?>
+    <?php include "Components/_Bootstrap.php"; ?>
     <style>
     @media (max-width : 800px) {
         .main {
@@ -543,15 +543,15 @@
                 </div>
                 <p class="text-center my-2"><em>Selected Avatar </em></p>
                 <div id="AvtarsSection" class="Avatars my-2">
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_1.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_1.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_2.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_2.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_3.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Gril_4.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_4.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Girl_3.jpg" alt="Avatars"></div>
-                    <div class="AvatarDiv"><img class="Avatar" src="../Img/Boy_5.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_1.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_2.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Gril_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_4.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Girl_3.jpg" alt="Avatars"></div>
+                    <div class="AvatarDiv"><img class="Avatar" src="Img/Boy_5.jpg" alt="Avatars"></div>
                 </div>
                 <p class="text-center details">My UID : <span style="color: skyblue"><?php echo $UID; ?></span></p>
                 <p class="text-center details">User Name : <span style="color: skyblue"><?php echo $UserName; ?></span>
@@ -662,7 +662,7 @@
 
     <div id="jumpTo" class="jumpTo">
         <!-- &#8631; -->
-        <img src="../Img/jumpTo.svg" alt="">
+        <img src="Img/jumpTo.svg" alt="">
     </div>
     </div>
 

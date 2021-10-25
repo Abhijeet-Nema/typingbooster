@@ -141,7 +141,7 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
 
 <body>
     <?php
-    require "../Components/_DbConnection.php";
+    require "Components/_DbConnection.php";
     $Err = false;
     // $NameOfTheUser = "";
     session_start();
@@ -246,7 +246,7 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
         </form>
     </div>
 
-    <?php include "../Components/_Footer.php";  ?>
+    <?php include "Components/_Footer.php";  ?>
     <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous">
