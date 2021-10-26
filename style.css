@@ -1,8 +1,8 @@
 body::before {
     content: "";
     position: absolute;
-    /* background: url("https://source.unsplash.com/1600x900/?typing"); */
-    background: url("Img/defaultbg.jpg");
+    background: url("https://source.unsplash.com/1600x900/?typing");
+   /* background: url("Img/defaultbg.jpg");*/
     top: 0;
     left: 0;
     height: 100%;

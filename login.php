@@ -235,7 +235,7 @@
             <div class="mt-2"><a href="contactus.php">Facing trouble / Contact us</a></div>
             <div class="mt-3 SignUp_Login">
                 <button class="btn btn-dark" type="submit">Login</button>
-                <span><a href="signup.php">Register for a free account/Sign up</a></span>
+                <span><a href="signup.php">Create an account/Sign up</a></span>
             </div>
         </form>
     </div>

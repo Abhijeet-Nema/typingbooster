@@ -330,12 +330,12 @@
                 ';
             }
             elseif ($DifficultySelected === "Intermediate"){
-                echo '<marquee scrollamount="10" id="MarqueeTarget" direction="left">
+                echo '<marquee scrollamount="6" id="MarqueeTarget" direction="left">
                         <pre id="Target">Click the Button to Start.</pre>
                       </marquee>';
             }
             else{
-                echo '<marquee scrollamount="15" id="MarqueeTarget" direction="left">
+                echo '<marquee scrollamount="10" id="MarqueeTarget" direction="left">
                         <pre id="Target">Click the Button to Start.</pre>
                       </marquee>';
             }
