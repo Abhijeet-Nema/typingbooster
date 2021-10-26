@@ -220,8 +220,8 @@
 
     #YourInputText {
         height: max-content;
-        width: max-content;
-        /* width: 100%; */
+        width: 100%;
+        overflow-y: visible;
         font-family: 'Roboto', sans-serif;
         font-size: 17px;
         color: rgb(0, 0, 0);
@@ -230,6 +230,7 @@
         top: 50%;
         left: 1%;
         transform: translateY(-50%);
+        padding: 0px 10px 0px 2px;
     }
 
     #timer {
@@ -241,8 +242,8 @@
         color: white;
         font-weight: bold;
         position: absolute;
-        top: 50%;
-        right: 1%;
+        top: -22%;
+        right: 4px;
         transform: translateY(-50%);
     }
 

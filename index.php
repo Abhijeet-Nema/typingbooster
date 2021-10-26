@@ -29,6 +29,8 @@ if($XP < 1){
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boost your typing experience in a enjoyable manner. Test your typing speed and improve it. Register now for a free acount !">
+    <meta name="keywords" content="typing typingbooster typingmaster fast-typing typefast rapidtyping mobiletyping keyboardtyping howtotypefast">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -223,8 +225,7 @@ if($XP < 1){
                 <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
                     <use xlink:href="#info-fill" /> </svg>
                 <div>
-                    You need atleast 1500 XP to unlock this challenge. You currently have
-                    <?php echo $XP; ?> XP. Do practice enough to play this challenge.
+                    Unlock this challenege at 1500 XP . You currently have <?php echo $XP; ?> XP.
                     <button type="button" class="btn-close" onclick="alertBar.style.display = 'none'" aria-label="Close"></button>
                 </div>
             </div>

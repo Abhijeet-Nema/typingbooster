@@ -613,7 +613,7 @@
                     </tr>
                     <tr>
                         <td>Average time (second per target) </td>
-                        <td><?php if($totaltargets > 0){echo ceil(($totalminutes * 60 +  $totalseconds)/$totaltargets) . " seconds/target";} else {echo "Nil";} ?></td>
+                        <td><?php if($totaltargets > 0){echo round(($totalminutes * 60 +  $totalseconds)/$totaltargets ,1) . " seconds/target";} else {echo "Nil";} ?></td>
                     </tr>
                 </tbody>
                 <thead>
