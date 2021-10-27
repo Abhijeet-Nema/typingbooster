@@ -354,10 +354,10 @@
 
     .Eyes {
         position: absolute;
-        top: 60%;
+        top: 61.3%;
         transform: translateY(-50%);
         right: 3%;
-        font-size: 17px;
+        font-size: 18.5px;
         cursor: pointer;
         color: grey;
         z-index: 2;

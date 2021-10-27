@@ -29,7 +29,7 @@ if($XP < 1){
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Boost your typing experience in a enjoyable manner. Test your typing speed and improve it. Register now for a free acount !">
+    <meta name="description" content="Boost your typing experience in an enjoyable manner. Test your typing speed and improve it. Register now for a free acount !">
     <meta name="keywords" content="typing typingbooster typingmaster fast-typing typefast rapidtyping mobiletyping keyboardtyping howtotypefast">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -360,7 +360,7 @@ if($XP < 1){
         </thead>
         <tbody>
             <tr>
-            <th class="text-center table-secondary">Begginer</th>
+            <th class="text-center table-secondary">Beginner</th>
             <td class="text-center">+ 10XP</td>
             <td class="text-center">+ 10XP</td>
             <td class="text-center">+ 10XP</td>

@@ -549,6 +549,7 @@ startBtn.addEventListener("click", () => {
     nextTarget();
     startTimer();
     InputText.disabled = false;
+    InputText.focus();
     window.addEventListener("keydown", (e) => {
         // e.preventDefault();
         // console.log(e.key);
@@ -571,6 +572,11 @@ startBtn.addEventListener("click", () => {
             if(tempCharCount > 1){
                 tempCharCount -= 2;
             }
+        }
+        if (e.key == "Enter") {
+            tempCharCount -= 1;
+            inputParas.push(InputText.value);
+            nextTarget();
         }
     })
 })
@@ -626,9 +632,9 @@ function startTimer() {
         let timeTaken = 60 - Number(Sec.innerHTML);
 
         let angleToRotate = Math.ceil((60 / timeTaken) * tempCharCount) * 1.125;
-        console.log(angleToRotate);
-        if (angleToRotate > 337) {
-            angleToRotate = 337;
+        // console.log(angleToRotate);
+        if (angleToRotate > 320) {
+            angleToRotate = 320;
         }
         if (angleToRotate < 0) {
             angleToRotate = 0;

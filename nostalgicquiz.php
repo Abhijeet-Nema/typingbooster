@@ -397,7 +397,7 @@
     let preveiousClickButton = '';
     let presentClickButton = '';
     let t1, t2;
-    let index;
+    let index = 0;
     let QuestionsStr;
     let UserName = <?php echo "\""; echo $UserName; echo "\""; echo ";"; ?>
     let questionDone = [];
@@ -438,7 +438,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
 
     setTimeout(() => {
         topStatus.innerHTML = "Abhijeet is typing...";
-    }, 500);
+    }, 600);
     setTimeout(() => {
         let time = new Date();
         let hours = time.getHours();
@@ -471,7 +471,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                     </div>
             </div>
             <div class="messageByYou">
-                   <div class="yourMessage">Let's see if you are still having that patience or smarthphones made you impatient 😏
+                   <div class="yourMessage">Let's see if you are still having that patience or smartphones made you impatient 😏
                     <span class="timeAndStatus">${hours}:${minutes}</span>
                     </div>
             </div>
@@ -508,7 +508,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
         `;
         topStatus.innerHTML = "online";
 
-    }, 1000);
+    }, 1500);
 
     Array.from(keypadButtons).forEach(button=>{
         button.addEventListener("click",(e)=>{
@@ -530,15 +530,18 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
             // console.log(preveiousClickButton);
             if(presentClickButton == preveiousClickButton){
                 t2 = Date.now();
-                // console.log((t2 - t1) / 1000);
-                if((t2-t1)/1000 < 1){
+                // console.log((t2 - t1) / 999.9);
+                if((t2-t1)/999.9 < 1){
                     index += 1;
                 }
                 else {
                     index = 0;
                 }
                 t1 = Date.now();
-                index = index%valueStr.length;
+                // index = index%valueStr.length;
+                if(index == valueStr.length){
+                    index = valueStr.length-1;
+                }
                 // console.log(index);
             }
             else {
@@ -562,6 +565,8 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
     })
 
     clearBtn.addEventListener("click",()=>{
+        index = 0;
+        preveiousClickButton = undefined;
         if(input.innerHTML != "Message"){
             input.innerHTML = input.innerHTML.substr(0, input.innerHTML.length - 1);
         }
@@ -571,6 +576,8 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
     })
 
     sendBtn.addEventListener("click",()=>{
+        index = 0;
+        preveiousClickButton = undefined;
         let time = new Date();
         let hours = time.getHours();
         let minutes = time.getMinutes();
@@ -597,7 +604,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                 rightCounts++;
                  setTimeout(() => {
                     topStatus.innerHTML = "Abhijeet is typing...";
-                 }, 500);
+                 }, 600);
 
                  setTimeout(() => {
                     let time = new Date();
@@ -621,7 +628,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                     if(questionDone.length == questionTargeted){
                         setTimeout(() => {
                             topStatus.innerHTML = "Abhijeet is typing...";
-                            }, 500);
+                            }, 600);
 
                         setTimeout(() => {
                          time = new Date();
@@ -644,9 +651,17 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                             <span class="timeAndStatus">${hours}:${minutes}</span>
                             </div>
                         </div>
+                         <div class="messageByYou">
+                            <div class="yourMessage">Getting you to home in 10 seconds...
+                            <span class="timeAndStatus">${hours}:${minutes}</span>
+                            </div>
+                        </div>
                     `;
                          topStatus.innerHTML = "online";
-                     }, 1000);
+                          setTimeout(() => {
+                                location.href = "index.php";
+                            },10000);
+                     }, 1500);
                     }
 
                     else {
@@ -668,7 +683,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
 
                         setTimeout(() => {
                             topStatus.innerHTML = "Abhijeet is typing...";
-                        }, 500);
+                        }, 600);
 
                         setTimeout(() => {
                             time = new Date();
@@ -713,17 +728,17 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                         </div>
                     `;
                             topStatus.innerHTML = "online";
-                        }, 1000);
+                        }, 1500);
                     }
 
                    
-                }, 1000);
+                }, 1500);
 
             }
             else {
                 setTimeout(() => {
                     topStatus.innerHTML = "Abhijeet is typing...";
-                }, 500);
+                }, 600);
 
                 setTimeout(() => {
                     let time = new Date();
@@ -747,7 +762,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                     if (questionDone.length == questionTargeted) {
                         setTimeout(() => {
                             topStatus.innerHTML = "Abhijeet is typing...";
-                        }, 500);
+                        }, 600);
 
                         setTimeout(() => {
                             time = new Date();
@@ -770,9 +785,18 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                             <span class="timeAndStatus">${hours}:${minutes}</span>
                             </div>
                         </div>
+                        <div class="messageByYou">
+                            <div class="yourMessage">Getting you to home in 10 seconds...
+                            <span class="timeAndStatus">${hours}:${minutes}</span>
+                            </div>
+                        </div>
                     `;
                             topStatus.innerHTML = "online";
-                        }, 1000);
+                            setTimeout(() => {
+                                location.href = "index.php";
+                            }, 10000);
+
+                        }, 1500);
                     }
 
                     else {
@@ -794,7 +818,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
 
                         setTimeout(() => {
                             topStatus.innerHTML = "Abhijeet is typing...";
-                        }, 500);
+                        }, 600);
 
                         setTimeout(() => {
                             time = new Date();
@@ -839,16 +863,16 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                         </div>
                     `;
                             topStatus.innerHTML = "online";
-                        }, 1000);
+                        }, 1500);
                     }
-                }, 1000);
+                }, 1500);
             }
 
         }
         else {
              setTimeout(() => {
                 topStatus.innerHTML = "Abhijeet is typing...";
-            }, 500);
+            }, 600);
 
             setTimeout(() => {
                 let time = new Date();
@@ -873,7 +897,7 @@ let optionCorrect = combinedQuestion[5].toLowerCase();
                         </div>
                     `;
                 topStatus.innerHTML = "online";
-            }, 1000);
+            }, 1500);
         }
     })
     

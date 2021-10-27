@@ -109,10 +109,10 @@
 
     .Eyes {
         position: absolute;
-        top: 64%;
+        top: 65%;
         transform: translateY(-50%);
         right: 3%;
-        font-size: 17px;
+        font-size: 18.5px;
         cursor: pointer;
         color: grey;
         z-index: 2;
@@ -211,11 +211,11 @@
             $Err = "Invalid Password";
             }
             else {
-            $_SESSION["UserName"] = $UserNameInDb;
-            $_SESSION["AvatarSrc"] = $AvatarSrc;
-            $_SESSION["loggedIn"] = true;
-           header("location: index.php");
-             }
+                $_SESSION["UserName"] = $UserNameInDb;
+                $_SESSION["AvatarSrc"] = $AvatarSrc;
+                $_SESSION["loggedIn"] = true;
+                echo "<script> location.href = 'index.php'; </script>";
+            }
         }
     }
     

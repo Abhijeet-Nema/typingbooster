@@ -487,16 +487,6 @@ let WordsArr = Words.split(";");
 Rounds.style.display = "none";
 RoundsBg.style.display = "none";
 
-Array.from(KeyboardBindings).forEach(Key => {
-    Key.addEventListener("click", (e) => {
-        e.preventDefault();
-        // console.log(e.target.innerText);
-        PrintKeys(e.target.innerText);
-
-    })
-
-})
-
 // function to print keys
 function PrintKeys(Key) {
     // console.log(Key);
@@ -566,6 +556,16 @@ startBtn.addEventListener("click", () => {
             })
             PrintKeys(e.key);
         }
+    })
+    
+    Array.from(KeyboardBindings).forEach(Key => {
+        Key.addEventListener("click", (e) => {
+            e.preventDefault();
+            // console.log(e.target.innerText);
+            PrintKeys(e.target.innerText);
+            navigator.vibrate(200);
+        })
+
     })
 })
 
