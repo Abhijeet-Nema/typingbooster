@@ -563,7 +563,7 @@ startBtn.addEventListener("click", () => {
             e.preventDefault();
             // console.log(e.target.innerText);
             PrintKeys(e.target.innerText);
-            navigator.vibrate(70);
+            navigator.vibrate(80);
         })
 
     })
