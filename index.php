@@ -99,7 +99,7 @@ if($XP < 1){
         }
 
         .Menu {
-            height: 90vh;
+            height: 99.5%;
             min-width: 30vw;
             background: rgba(0, 0, 0, 0.3);
             display: flex;
