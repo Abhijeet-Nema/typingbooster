@@ -60,6 +60,10 @@
             transform: translate(-50%, -50%);
         }
 
+        .Eyes {
+            right: 5% !important;
+        }
+
     }
 
     /* Media Queries Ends here*/

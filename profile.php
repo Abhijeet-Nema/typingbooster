@@ -126,6 +126,10 @@
             width: 100% !important;
             font-size: 16px !important;
         }
+
+        .Eyes {
+            right: 5% !important;
+        }
     }
 
     /* Media Query ends here */

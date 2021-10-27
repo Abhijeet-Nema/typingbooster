@@ -54,6 +54,9 @@
         .Alert {
             font-size: 14px !important;
         }
+        .Eyes {
+            right: 5% !important;
+        }
 
     }
 
