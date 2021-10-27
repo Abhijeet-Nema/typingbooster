@@ -96,34 +96,43 @@ if($XP < 1){
         .Main {
             display: grid;
             grid-template-columns: 1.6fr 1fr;
+            height: 100%;
         }
 
         .Menu {
-            height: 99.5%;
+            height: 100%;
             min-width: 30vw;
             background: rgba(0, 0, 0, 0.3);
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: space-evenly;
+            /* justify-content: space-evenly; */
         }
 
         .Info {
-            height: 100%;
+            height: 90vh;
             min-width: 30vw;
             background: rgba(0, 0, 0, 0.7);
             /* display: none; */
             color: white;
             padding: 15px;
+            transform: translateY(-15px);
+        }
+
+        .navbar {
+            z-index: 2;
+        }
+        #Footer {
+            z-index: 2;
         }
 
         .logo {
             width: max-content;
-            margin: 0px auto;
+            margin: 5px auto;
         }
 
         .logo img {
-            height: 33vh;
+            height: 30.5vh;
             /* border-radius: 50%; */
         }
 
@@ -137,6 +146,7 @@ if($XP < 1){
             align-items: center;
             border-radius: 10px;
             /* display: none; */
+            justify-self: flex-end
         }
 
         .Training {
