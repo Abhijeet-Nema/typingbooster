@@ -16,6 +16,7 @@ INSERT INTO `feedback` (`sno`, `submitted_by`, `related_with`, `Time`) VALUES ('
         integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="icon" href="Img/favicon.jpg" />
 
     <title>Contact</title>
     <style>

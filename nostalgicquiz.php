@@ -19,7 +19,7 @@
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
     <link rel="stylesheet" href="style.css">
     <?php require "Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="Img/Logo.jpg" />
+    <link rel="icon" href="Img/favicon.jpg" />
     <title>Nostalgic Quiz</title>
     <style>
         @media (max-width: 800px){

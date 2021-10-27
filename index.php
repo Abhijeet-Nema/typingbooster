@@ -38,7 +38,8 @@ if($XP < 1){
     <link href="https://fonts.googleapis.com/css2?family=Gentium+Basic&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <?php require "Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="Img/Logo.jpg" />
+    <link rel="icon" href="Img/favicon.jpg" />
+
     <title>Home</title>
     <style>
         * {
