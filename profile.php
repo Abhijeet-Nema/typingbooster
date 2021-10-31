@@ -25,6 +25,7 @@
     $experthighest = $Record["experthighest"];
     $cpmhighest = $Record["cpmhighest"];
     $minigamehighest = $Record["minigamehighest"];
+    $pass = $Record["pass"];
     $TimeOfCreation = $Record["TimeOfCreation"];
 
     // echo $TimeOfCreation;
@@ -562,6 +563,8 @@
                 </p>
                 <p class="text-center details"><em>XP</em> earned : <span
                         style="color: skyblue"><?php echo $XP; ?></span></p>
+                <?php if($XP < 1500){echo "<p class='text-center details'>Special passes : <span
+                        style='color: skyblue'> $pass left</span></p>";} ?>
                 <p class="text-center details">Created on : <span id="creationTime"
                         style="color: skyblue"><?php echo $TimeOfCreation; ?></span></p>
                 <hr>

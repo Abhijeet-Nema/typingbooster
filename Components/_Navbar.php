@@ -16,6 +16,7 @@ if (!isset($_SESSION["loggedIn"])) {
   // echo var_dump($Record);
   $XP = $Record["XP"];
   $UserID = $Record["UserID"];
+  $pass = $Record["pass"];
 
   # Changing string to int 
   $XP = (int)$XP;
@@ -40,8 +41,9 @@ echo '<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <li class="dropdown-item px-4 my-1"><img style="border-radius: 50%;" class="DP" src="'.$AvatarSrc.'" alt="Your Avatar" width="60" height="60"
                 class="d-inline-block align-text-top"><span> '.$UserName.'</span></li>
             <li class="dropdown-item px-4 my-1">XP Earned : <strong> '.$XP.' </strong> </li>
-            <li class="dropdown-item px-4 my-1">My UID : '.$UserID.' <small> (for account recovery) </small> </li>
-            <li><hr class="dropdown-divider"></li>
+            <li class="dropdown-item px-4 my-1">My UID : '.$UserID.' <small> (for account recovery) </small> </li>';
+            if($XP < 1500) {echo '<li class="dropdown-item px-4 my-1">Speical passes : '.$pass.' left </li>';}
+            echo '<li><hr class="dropdown-divider"></li>
             <li><a href="profile.php"><button style="width: 100%;" class="btn btn-outline-warning">Manage Profile</button></a></li>
           </ul>
         </li>

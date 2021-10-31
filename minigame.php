@@ -1,5 +1,26 @@
 <?php require "Components/_DbConnection.php"; 
  session_start();
+
+    $UserName = $_SESSION["UserName"];
+
+    $sql = "SELECT * FROM `usersbase` WHERE `UserName` = '$UserName'";
+    $Result = mysqli_query($Connection,$sql);
+    // echo var_dump($Result);
+    $UserRow = mysqli_fetch_assoc($Result);
+    $XP = $UserRow["XP"];
+    $pass = $UserRow["pass"];
+    if($XP < 1500){
+        $playsLeft = $pass;
+        if($pass > 0){
+            $pass -= 1;
+        }
+        $playsLeft--;
+        $sql = "UPDATE `usersbase` SET `pass` = '$pass' WHERE `usersbase`.`UserName` = '$UserName'";
+        $Result = mysqli_query($Connection,$sql);
+        if($playsLeft == -1){
+            header("Location: index.php");
+        }
+    }
 ?>
 
 <!DOCTYPE html>

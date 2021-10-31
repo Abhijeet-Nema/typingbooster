@@ -10,6 +10,7 @@ $Result = mysqli_query($Connection,$sql);
 $Record = mysqli_fetch_assoc($Result);
 // echo var_dump($Record);
 $XP = $Record["XP"];
+$pass = $Record["pass"];
 
 # Changing string to int 
 $XP = (int)$XP;
@@ -236,7 +237,7 @@ if($XP < 1){
                 <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
                     <use xlink:href="#info-fill" /> </svg>
                 <div>
-                    Unlock this challenege at 1500 XP . You currently have <?php echo $XP; ?> XP.
+                    You have used all your special passes. Unlock this challenege at 1500 XP . You currently have <?php echo $XP; ?> XP.
                     <button type="button" class="btn-close" onclick="alertBar.style.display = 'none'" aria-label="Close"></button>
                 </div>
             </div>
@@ -269,17 +270,17 @@ if($XP < 1){
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
                 <a href="cpmchallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
 
-                <?php if ($XP>=1500) { echo '<a href="minigame.php">'; } ?>
+                <?php if ($XP>=1500 || $pass > 0) { echo '<a href="minigame.php">'; } ?>
                 <button id="minigamebtn" class="ChallengesOpts OptionsBtn my-1">Mini Game
-                    <?php if ($XP<1500) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
+                    <?php if ($XP<1500 && $pass == 0) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
-                <?php if ($XP>=1500) { echo '</a>'; } ?>
+                <?php if ($XP>=1500 || $pass > 0) { echo '</a>'; } ?>
 
-                <?php if ($XP>=1500) { echo '<a href="nostalgicquiz.php">'; } ?>
+                <?php if ($XP>=1500 || $pass > 0) { echo '<a href="nostalgicquiz.php">'; } ?>
                 <button id="nostalgicquizbtn" class="ChallengesOpts OptionsBtn my-1">Nostalgic Quiz
-                    <?php if ($XP<1500) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
+                    <?php if ($XP<1500 && $pass == 0) { echo ' <i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
-                <?php if ($XP>=1500) { echo '</a>'; } ?>
+                <?php if ($XP>=1500 || $pass > 0) { echo '</a>'; } ?>
 
                 <button id="CLoseChallenegsMenu" onclick="ShowOptMenu('MenuOptions',this.id)"
                     class="OptionsBtn my-1">&#8592
@@ -317,7 +318,7 @@ if($XP < 1){
     let alertBar = document.getElementById("alertBar");
 
     <?php
-        if($XP < 1500){
+        if($XP<1500 && $pass == 0){
             echo "
             minigamebtn.addEventListener('click', () => {
                 alertBar.style.display = 'block';
