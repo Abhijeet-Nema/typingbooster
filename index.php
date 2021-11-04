@@ -257,7 +257,7 @@ if($XP < 1){
                 <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
                     <use xlink:href="#info-fill" /> </svg>
                 <div>
-                    You have used all your special passes. Unlock this challenege at <span id="desiredXP"></span> XP . You currently have <?php echo $XP; ?> XP.
+                    You have used all your special passes. Unlock this challenge at <span id="desiredXP"></span> XP . You currently have <?php echo $XP; ?> XP.
                     <button type="button" class="btn-close" onclick="alertBar.style.display = 'none'" aria-label="Close"></button>
                 </div>
             </div>
@@ -271,7 +271,7 @@ if($XP < 1){
             <div id="MenuOptions" class="SubMenu MenuOptions my-1">
                 <button id="TrainingOpt" onclick="ShowOptMenu('TrainingMenu',this.id)"
                     class="OptionsBtn my-1">Training</button>
-                <button id="ChallenegesOpt" onclick="ShowOptMenu('ChallengesMenu',this.id)"
+                <button id="challengesOpt" onclick="ShowOptMenu('ChallengesMenu',this.id)"
                     class="OptionsBtn my-1">Challenges</button>
                 <a href="profile.php"> <button class="OptionsBtn my-1">My Profile</button> </a>
                 <a href="contactus.php"> <button class="OptionsBtn my-1">Report/Contact Us</button> </a>
