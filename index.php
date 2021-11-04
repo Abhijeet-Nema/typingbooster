@@ -212,14 +212,34 @@ if($XP < 1){
     <?php
     if($FirstSignUp){
         // sql for updating the XP 
-        $sql = "UPDATE `usersbase` SET `XP` = '250' WHERE `usersbase`.`UserName` = '$UserName'";
+        // $sql = "UPDATE `usersbase` SET `XP` = '500' WHERE `usersbase`.`UserName` = '$UserName'";
+        $today = date("d m Y");
+        if($today == "04 11 2021"){
+            $sql = "UPDATE `usersbase` SET `XP` = '500' WHERE `usersbase`.`UserName` = '$UserName'";
+        }
+        else {
+            $sql = "UPDATE `usersbase` SET `XP` = '250' WHERE `usersbase`.`UserName` = '$UserName'";
+        }
         $Result = mysqli_query($Connection,$sql);
-        echo '
+        $today = date("d m Y");
+        // echo $today;
+        if($today == "04 11 2021"){
+             echo '
          <div id="SignUpBonusCont">
-            <img class="Banner" src="Img/Bonus.png" alt="Banner">
+            <img class="Banner" src="Img/diwaliBonus.jpg" alt="Banner">
             <button id="AcceptBonusBtn" class="btn btn-dark"><a href="'.$_SERVER["PHP_SELF"].'">Accept & Close</a></button>
          </div>
         ';
+        }
+        else {
+            echo '
+         <div id="SignUpBonusCont">
+            <img class="Banner" src="Img/Bonus.jpg" alt="Banner">
+            <button id="AcceptBonusBtn" class="btn btn-dark"><a href="'.$_SERVER["PHP_SELF"].'">Accept & Close</a></button>
+         </div>
+        ';
+        }
+        
     }
     ?>
 
@@ -237,7 +257,7 @@ if($XP < 1){
                 <svg class="bi flex-shrink-0 me-2" width="24" height="24" role="img" aria-label="Info:">
                     <use xlink:href="#info-fill" /> </svg>
                 <div>
-                    You have used all your special passes. Unlock this challenege at 1500 XP . You currently have <?php echo $XP; ?> XP.
+                    You have used all your special passes. Unlock this challenege at <span id="desiredXP"></span> XP . You currently have <?php echo $XP; ?> XP.
                     <button type="button" class="btn-close" onclick="alertBar.style.display = 'none'" aria-label="Close"></button>
                 </div>
             </div>
@@ -270,11 +290,11 @@ if($XP < 1){
             <div id="ChallengesMenu" class="SubMenu Challenges my-4">
                 <a href="cpmchallenge.php"> <button class="ChallengesOpts OptionsBtn my-1">CPM speedtest</button> </a>
 
-                <?php if ($XP>=1500 || $pass > 0) { echo '<a href="minigame.php">'; } ?>
+                <?php if ($XP>=1000 || $pass > 0) { echo '<a href="minigame.php">'; } ?>
                 <button id="minigamebtn" class="ChallengesOpts OptionsBtn my-1">Mini Game
-                    <?php if ($XP<1500 && $pass == 0) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
+                    <?php if ($XP<1000 && $pass == 0) { echo '<i class="fa mx-2 fa-lock" aria-hidden="true"></i>'; } ?>
                 </button>
-                <?php if ($XP>=1500 || $pass > 0) { echo '</a>'; } ?>
+                <?php if ($XP>=1000 || $pass > 0) { echo '</a>'; } ?>
 
                 <?php if ($XP>=1500 || $pass > 0) { echo '<a href="nostalgicquiz.php">'; } ?>
                 <button id="nostalgicquizbtn" class="ChallengesOpts OptionsBtn my-1">Nostalgic Quiz
@@ -316,15 +336,26 @@ if($XP < 1){
     let minigamebtn = document.getElementById("minigamebtn");
     let nostalgicquizbtn = document.getElementById("nostalgicquizbtn");
     let alertBar = document.getElementById("alertBar");
+    let desiredXP = document.getElementById("desiredXP");
 
     <?php
-        if($XP<1500 && $pass == 0){
-            echo "
+        if($XP<1000 && $pass == 0){
+             echo "
             minigamebtn.addEventListener('click', () => {
+                desiredXP.innerHTML = 1000;
                 alertBar.style.display = 'block';
             })
 
             nostalgicquizbtn.addEventListener('click', () => {
+                desiredXP.innerHTML = 1500;
+                alertBar.style.display = 'block';
+            })
+            ";
+        }
+        elseif($XP<1500 && $pass == 0){
+            echo "
+            nostalgicquizbtn.addEventListener('click', () => {
+                desiredXP.innerHTML = 1500;
                 alertBar.style.display = 'block';
             })
             ";

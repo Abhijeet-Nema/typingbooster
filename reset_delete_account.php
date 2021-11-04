@@ -62,7 +62,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 
     // Resetting the account from usersbase
 
-    $sql ="UPDATE `usersbase` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '0', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '0', `mistakes` = '0', `totalminutes` = '0', `totalseconds` = '0', `beginnerhighest` = '0', `intermediatehighest` = '0', `experthighest` = '0',`cpmhighest` = '0', `minigamehighest` = '0' WHERE `usersbase`.`UserName` = '$UserName'";
+    $sql ="UPDATE `usersbase` SET `UserID` = '$UserID', `UserName` = '$UserName', `Password` = '$Password', `XP` = '250', `AvatarSrc` = '$AvatarSrc', `totaltargets` = '0', `mistakes` = '0', `totalminutes` = '0', `totalseconds` = '0', `beginnerhighest` = '0', `intermediatehighest` = '0', `experthighest` = '0',`cpmhighest` = '0', `minigamehighest` = '0',`pass` = '3' WHERE `usersbase`.`UserName` = '$UserName'";
 
     $Result = mysqli_query($Connection,$sql);
         header("Location: profile.php");

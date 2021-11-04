@@ -9,7 +9,7 @@
     $UserRow = mysqli_fetch_assoc($Result);
     $XP = $UserRow["XP"];
     $pass = $UserRow["pass"];
-    if($XP < 1500){
+    if($XP < 1000){
         $playsLeft = $pass;
         if($pass > 0){
             $pass -= 1;
