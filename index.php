@@ -214,16 +214,16 @@ if($XP < 1){
         // sql for updating the XP 
         // $sql = "UPDATE `usersbase` SET `XP` = '500' WHERE `usersbase`.`UserName` = '$UserName'";
         $today = date("d m Y");
-        if($today == "04 11 2021"){
+        if($today == "05 11 2021" || $today == "06 11 2021"){
             $sql = "UPDATE `usersbase` SET `XP` = '500' WHERE `usersbase`.`UserName` = '$UserName'";
         }
         else {
             $sql = "UPDATE `usersbase` SET `XP` = '250' WHERE `usersbase`.`UserName` = '$UserName'";
         }
         $Result = mysqli_query($Connection,$sql);
-        $today = date("d m Y");
+        // $today = date("d m Y");
         // echo $today;
-        if($today == "04 11 2021"){
+        if($today == "05 11 2021" || $today == "06 11 2021"){
              echo '
          <div id="SignUpBonusCont">
             <img class="Banner" src="Img/diwaliBonus.jpg" alt="Banner">
