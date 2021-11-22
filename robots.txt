@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: Components/
+Disallow: updatexp.php
+Disallow: style.css
+Disallow: reset_delete_account.php
+Disallow: google37c8f4fdd8152020.html
+
+Sitemap: https://typingbooster.me/sitemap.xml
