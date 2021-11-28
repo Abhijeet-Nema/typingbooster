@@ -17,6 +17,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="Img/favicon.jpg" />
+    <meta name="description" content="Boost your typing experience in an enjoyable manner. Test your typing speed and improve it. Register now for a free acount !">
+    <meta name="keywords" content="typing booster typingboostersignup signup typingbooster typingmaster fast-typing typefast rapidtyping mobiletyping keyboardtyping howtotypefast">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.css">
 
     <!-- Bootstrap CSS -->
