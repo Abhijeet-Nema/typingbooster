@@ -11,14 +11,14 @@
 <html lang="en">
 
 <head>
-    <title>Sign up</title>
+    <title>TypingBooster - Sign up</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="Img/favicon.jpg" />
-    <meta name="description" content="Boost your typing experience in an enjoyable manner. Test your typing speed and improve it. Register now for a free acount !">
-    <meta name="keywords" content="typing booster typingboostersignup signup typingbooster typingmaster fast-typing typefast rapidtyping mobiletyping keyboardtyping howtotypefast">
+    <link rel="icon" href="Img/favicon.ico" />
+    <meta name="description" content="Typingbooster is a free typing utilty to enhance typing speed with enjoying | Boost your typing experience in an enjoyable manner. Test your typing speed and improve it. Register now for a free account | Login to your existing typingbooster account. | Know your stats">
+    <meta name="keywords" content="typing typingbooster typingboosterhome typingboosterindex typing booster typingboostersignup signup create account typingmaster fast-typing typefast rapidtyping mobiletyping keyboardtyping howtotypefast">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.0/css/all.css">
 
@@ -293,7 +293,7 @@
     ?>
     <div id="logo">Typing Booster</div>
     <div class="container mt-4">
-        <h2 class="text-center">Sign up for a New Account</h2>
+        <h2 class="text-center">Sign up to start with TypingBooster</h2>
         <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="POST">
             <div class="inputCon"><input placeholder=" " class="Inputs" type="text" name="UserName" id="UserName">
                 <label for="UserName">User Name</label>

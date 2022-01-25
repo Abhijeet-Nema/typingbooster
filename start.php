@@ -20,10 +20,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <?php require "Components/_Bootstrap.php"; ?>
-    <link rel="icon" href="Img/favicon.jpg" />
+    <link rel="icon" href="Img/favicon.ico" />
     <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=WindSong:wght@500&display=swap"
         rel="stylesheet">
-    <title>Start Your Game -
+    <title>TypingBooster -
         <?php echo $DifficultySelected; ?>
     </title>
     <style>
