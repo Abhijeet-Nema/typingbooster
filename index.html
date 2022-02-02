@@ -12,7 +12,9 @@
     <link rel="icon" href="Img/favicon.ico" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Elsie&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@1,300&family=Klee+One&display=swap"
+        rel="stylesheet">
 
 
     <title>TypingBooster - Overview</title>
@@ -130,12 +132,6 @@
             display: flex;
             flex-direction: column;
         }
-        
-        #msgFromDeveloper {
-            padding-top: 25px;
-            height: 40vh;
-            background: #011627;
-        }
 
         #manSvg {
             position: absolute;
@@ -148,9 +144,8 @@
         .details {
             font-size: 35px;
             width: 35%;
-            top: 19%;
-            left: 40%;
-            transform: translateX(-50%);
+            top: 20%;
+            left: 20%;
             color: #FBFFFE;
             position: absolute;
             /* border: 2px solid; */
@@ -161,17 +156,17 @@
 
         @keyframes details {
             0% {
-                transform: translate(-50%, -50%);
+                transform: translateY(-50%);
                 opacity: 0;
             }
 
             50% {
-                transform: translate(-50%, 0%);
-                opacity: 0.8;
+                transform: translateY(10%);
+                opacity: 1;
             }
 
             100% {
-                transform: translate(-50%, 0%);
+                transform: translateY(0%);
                 opacity: 1;
             }
         }
@@ -183,7 +178,8 @@
             align-items: center;
             justify-content: start;
         }
-        .detailTitle{
+
+        .detailTitle {
             margin-top: 25px;
             width: 40%;
             height: max-content;
@@ -198,8 +194,8 @@
             color: #011627;
             border-radius: 10px 10px 0px 0px;
         }
-        
-        .detailDescription{
+
+        .detailDescription {
             width: 60%;
             height: max-content;
             background: #dbdbdb;
@@ -213,6 +209,7 @@
             color: #011627;
             border-radius: 0px 10px 10px 10px;
         }
+
         .sticks {
             width: 1.5px;
             height: 50px;
@@ -233,16 +230,19 @@
             animation: step2 1s ease 1 forwards;
             animation-play-state: paused;
         }
+
         #step3 {
             transform: translateX(-66.6%);
             animation: step3 2s ease 1 forwards;
             animation-play-state: paused;
         }
+
         #next2 {
             animation: next2 0.7s 2s ease 1 forwards;
             animation-play-state: paused;
             opacity: 0;
         }
+
         #next1 {
             animation: next1 0.7s 1s ease 1 forwards;
             animation-play-state: paused;
@@ -253,6 +253,7 @@
             from {
                 transform: translateX(-33.3%);
             }
+
             to {
                 transform: translateX(0%);
             }
@@ -262,6 +263,7 @@
             from {
                 opacity: 0;
             }
+
             to {
                 opacity: 1;
             }
@@ -271,6 +273,7 @@
             from {
                 opacity: 0;
             }
+
             to {
                 opacity: 1;
             }
@@ -280,15 +283,17 @@
             0% {
                 transform: translateX(-66.6%);
             }
+
             50% {
                 transform: translateX(-33.3%);
             }
+
             100% {
                 transform: translateX(0%);
             }
         }
 
-         #screenshotsSection {
+        #screenshotsSection {
             padding-top: 25px;
             height: 70vh;
             background: #FBFFFE;
@@ -296,6 +301,15 @@
         }
 
         .screenshots {
+            height: 60vh;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            display: none;
+        }
+        .screenshotsPhone {
             height: 60vh;
             position: absolute;
             top: 50%;
@@ -315,6 +329,7 @@
             transition: all 0.2s;
             padding: 5px;
         }
+
         #previous {
             position: absolute;
             width: 4vw;
@@ -325,9 +340,11 @@
             transition: all 0.2s;
             padding: 5px;
         }
+
         #next:hover {
             border: 1px solid;
         }
+
         #previous:hover {
             border: 1px solid;
         }
@@ -352,7 +369,152 @@
             /* background: #011627; */
             border-radius: 50%;
         }
-        
+
+        #msgFromDeveloper {
+            padding-top: 25px;
+            height: 50vh;
+            background: #011627; 
+            position: relative;
+        }
+
+        .msgBox {
+            position: absolute;
+            background: #FBFFFE;
+            width: 75%;
+            margin: auto;
+            height: 70%;
+            bottom: 10%;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: space-between;
+            /* align-items: center; */
+            /* border: none; */
+            border-radius: 5px;
+            padding: 25px;
+            flex-direction: column;
+        }
+
+        .msg {
+            font-size: 20px;
+            /* width: 95%; */
+            color: #011627;
+            /* font-family: 'Cormorant', serif; */
+            font-family: 'Klee One', cursive;
+        }
+
+        #quotation {
+            width: 1.4vw;
+        }
+
+        .sectionHeadins{
+                margin: 0px 50px;
+                 font-family: 'Elsie', cursive;
+                 font-size: 30px;
+        }
+
+        @media (max-width: 700px) {
+            .btns {
+                display: none;
+            }
+            .titleHeading {
+                font-size: 20px;
+            }
+            .details {
+                font-size: 18px;
+                width: 50%;
+                top: 10%;
+                left: 10%;
+            }
+
+            #visual {
+                height: 45vh;
+            }
+
+            .activeloginSignupBtns {
+                height: 3.2vh;
+                width: 15vw;
+                padding: 0px 0px;
+                font-size: 11px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #manSvg {
+                position: absolute;
+                top: 3%;
+                right: 0%;
+                width: 55vw;
+            }
+
+            .sectionHeadins{
+                font-size: 22px;
+                margin: auto;
+                width: 95%;
+            }
+            .detailTitle {
+            width: 95%;
+            font-size: 15px;
+            margin: 25px auto auto auto;
+            } 
+            .detailDescription {
+                width: 95%;
+                font-size: 15px;
+                margin: 0px auto;
+                border-radius: 0px 0px 10px 10px;
+            }  
+            #process {
+                width: unset;
+            }
+            #ssBox {
+                width: 95vw;
+            }
+            .screenshots {
+                width: 80vw;
+                height: auto;
+            }
+
+            .screenshotsPhone {
+                width: auto;
+                height: 65%;
+                top: 54%;
+            }
+            #screenshotsSection {
+                height: 42vh;
+            }
+            #next {
+                width: 9vw;
+                right: 0;
+            }
+            #previous {
+                width: 9vw;
+                left: 0;
+            }
+            #imgStatus {
+                width: 18%;
+                bottom: 4%;
+            }
+            .circles {
+                height: 6px;
+                width: 6px;
+            }
+            #msgFromDeveloper {
+                min-height: 60vh;
+            }
+            .msgBox {
+                width: 95%;
+                height: 74%;
+                border-radius: 3px;
+                padding: 12px;
+            }
+            #quotation {
+                width: 5vw;
+            }    
+            .msg {
+                font-size: 14.1px;
+            }   
+        }
     </style>
 </head>
 
@@ -361,7 +523,7 @@
         <a class="titleHeading" href="/">Typing Booster</a>
         <div class="btns">
             <a class="loginSignupBtns" href="./login.php">Login</a>
-            <a class="loginSignupBtns"  href="./signup.php">Sign Up</a>
+            <a class="loginSignupBtns" href="./signup.php">Sign Up</a>
         </div>
     </div>
 
@@ -1128,99 +1290,140 @@
     </div>
 
     <div id="moreDetails">
-        <p style="margin: 0px 50px; font-family: 'Elsie', cursive; font-size: 30px;">Top Highlights</p>
+        <p class="sectionHeadins">Top Highlights</p>
         <div class="detailTitle">
             Runs on multiple devices
         </div>
         <div class="detailDescription">
-            Typing Booster is platform independent web application which allows user to login and play with different devices without having the fear of losing their saved data. Improve typing speed in PC, Laptop, Tablet, Android or iPhone while staying with us.
+            Typing Booster is platform independent web application which allows user to login and play with different
+            devices without having the fear of losing their saved data. Improve typing speed in PC, Laptop, Tablet,
+            Android or iPhone while staying with us.
         </div>
         <div class="detailTitle">
             Secure
         </div>
         <div class="detailDescription">
-            Typing Booster is a secured application. We do not share any of your data with anyone. No one can see your stats unless you share it yourself. It is made private to you.
+            Typing Booster is a secured application. We do not share any of your data with anyone. No one can see your
+            stats unless you share it yourself. It is made private to you.
         </div>
         <div class="detailTitle">
             Interesting and Interactive Design
         </div>
         <div class="detailDescription">
-            To make you feel more interested, it is designed like a game where you get reward for victory and penalised for defeat. Mini games there help to make you feel refresh after so much of typing, typing and typing.
+            To make you feel more interested, it is designed like a game where you get reward for victory and penalised
+            for defeat. Mini games there help to make you feel refresh after so much of typing, typing and typing.
         </div>
     </div>
 
     <div id="processExplained">
-        <p style="margin: 0px 50px; font-family: 'Elsie', cursive; font-size: 30px;">Quick steps for a new user</p>
+        <p class="sectionHeadins">Quick steps for a new user</p>
         <div id="process">
-            <svg viewBox="0 0 1188 367" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <g id="procedure" clip-path="url(#clip0_5_3)">
-    <rect width="1188" height="367" fill="#FFEEF2"/>
-    <g id="stepsDetails">
-    <text id="Step 1 : Creating Account" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="29" y="34.7344">Step 1 : Creating Account</tspan></text>
-    <text id="Step 3 : Start Playing" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="874" y="34.7344">Step 3 : Start Playing</tspan></text>
-    <text id="Step 2 : Login" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="518" y="34.7344">Step 2 : Login</tspan></text>
-    </g>
-    <g id="step1">
-    <rect id="Rectangle 3" y="60.4716" width="396" height="306.528" fill="#577590"/>
-    <g id="Visit Sign Up page, choose a Username, Password and Display Picture and click on Sign Up" filter="url(#filter0_d_5_3)">
-    <text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="30" letter-spacing="0em"><tspan x="29" y="168.683">Visit Sign Up page, choose </tspan><tspan x="29" y="203.683">a Username, Password and </tspan><tspan x="29" y="238.683">Display Picture and click </tspan><tspan x="29" y="273.683">on Sign Up</tspan></text>
-    </g>
-    </g>
-    <g id="step2">
-    <rect id="Rectangle 2" x="396" y="60.4716" width="396" height="306.528" fill="#FBFFFE"/>
-    <text id="After signing up successfully, visit Login page and enter your credentials. Click on Login" fill="#577590" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="489" y="156.061">After signing up </tspan><tspan x="489" y="188.061">successfully, visit Login </tspan><tspan x="489" y="220.061">page and enter your </tspan><tspan x="489" y="252.061">credentials. Click on </tspan><tspan x="489" y="284.061">Login</tspan></text>
-    </g>
-    <g id="step3">
-    <rect id="Rectangle 4" x="792" y="60.4716" width="396" height="306.528" fill="#577590"/>
-    <g id="Now, start your Typing Journey and improve your speed. Enjoy &#226;&#156;&#140;" filter="url(#filter1_d_5_3)">
-    <text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="30" letter-spacing="0em"><tspan x="888" y="168.683">Now, start your </tspan><tspan x="888" y="203.683">Typing Journey and </tspan><tspan x="888" y="238.683">improve your speed. </tspan><tspan x="888" y="273.683">Enjoy &#x270c;</tspan></text>
-    </g>
-    </g>
-    <path id="next1" d="M476 213.214L396 256.483V169.946L476 213.214Z" fill="#577590"/>
-    <path id="next2" d="M872 213.214L792 256.483V169.946L872 213.214Z" fill="#FBFFFE"/>
-    </g>
-    <defs>
-    <filter id="filter0_d_5_3" x="25.2197" y="147.351" width="351.491" height="140.847" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
-    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-    <feOffset dy="4"/>
-    <feGaussianBlur stdDeviation="2"/>
-    <feComposite in2="hardAlpha" operator="out"/>
-    <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3"/>
-    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape"/>
-    </filter>
-    <filter id="filter1_d_5_3" x="883.985" y="148.128" width="262.956" height="139.924" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
-    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-    <feOffset dy="4"/>
-    <feGaussianBlur stdDeviation="2"/>
-    <feComposite in2="hardAlpha" operator="out"/>
-    <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3"/>
-    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape"/>
-    </filter>
-    <clipPath id="clip0_5_3">
-    <rect width="1188" height="367" fill="white"/>
-    </clipPath>
-    </defs>
+            <svg id="ssBox" viewBox="0 0 1188 367" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g id="procedure" clip-path="url(#clip0_5_3)">
+                    <rect width="1188" height="367" fill="#FFEEF2" />
+                    <g id="stepsDetails">
+                        <text id="Step 1 : Creating Account" fill="black" xml:space="preserve" style="white-space: pre"
+                            font-family="Calisto MT" font-size="28" letter-spacing="0em">
+                            <tspan x="29" y="34.7344">Step 1 : Creating Account</tspan>
+                        </text>
+                        <text id="Step 3 : Start Playing" fill="black" xml:space="preserve" style="white-space: pre"
+                            font-family="Calisto MT" font-size="28" letter-spacing="0em">
+                            <tspan x="874" y="34.7344">Step 3 : Start Playing</tspan>
+                        </text>
+                        <text id="Step 2 : Login" fill="black" xml:space="preserve" style="white-space: pre"
+                            font-family="Calisto MT" font-size="28" letter-spacing="0em">
+                            <tspan x="518" y="34.7344">Step 2 : Login</tspan>
+                        </text>
+                    </g>
+                    <g id="step1">
+                        <rect id="Rectangle 3" y="60.4716" width="396" height="306.528" fill="#577590" />
+                        <g id="Visit Sign Up page, choose a Username, Password and Display Picture and click on Sign Up"
+                            filter="url(#filter0_d_5_3)">
+                            <text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT"
+                                font-size="30" letter-spacing="0em">
+                                <tspan x="29" y="168.683">Visit Sign Up page, choose </tspan>
+                                <tspan x="29" y="203.683">a Username, Password and </tspan>
+                                <tspan x="29" y="238.683">Display Picture and click </tspan>
+                                <tspan x="29" y="273.683">on Sign Up</tspan>
+                            </text>
+                        </g>
+                    </g>
+                    <g id="step2">
+                        <rect id="Rectangle 2" x="396" y="60.4716" width="396" height="306.528" fill="#FBFFFE" />
+                        <text
+                            id="After signing up successfully, visit Login page and enter your credentials. Click on Login"
+                            fill="#577590" xml:space="preserve" style="white-space: pre" font-family="Calisto MT"
+                            font-size="28" letter-spacing="0em">
+                            <tspan x="489" y="156.061">After signing up </tspan>
+                            <tspan x="489" y="188.061">successfully, visit Login </tspan>
+                            <tspan x="489" y="220.061">page and enter your </tspan>
+                            <tspan x="489" y="252.061">credentials. Click on </tspan>
+                            <tspan x="489" y="284.061">Login</tspan>
+                        </text>
+                    </g>
+                    <g id="step3">
+                        <rect id="Rectangle 4" x="792" y="60.4716" width="396" height="306.528" fill="#577590" />
+                        <g id="Now, start your Typing Journey and improve your speed. Enjoy &#226;&#156;&#140;"
+                            filter="url(#filter1_d_5_3)">
+                            <text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT"
+                                font-size="30" letter-spacing="0em">
+                                <tspan x="888" y="168.683">Now, start your </tspan>
+                                <tspan x="888" y="203.683">Typing Journey and </tspan>
+                                <tspan x="888" y="238.683">improve your speed. </tspan>
+                                <tspan x="888" y="273.683">Enjoy &#x270c;</tspan>
+                            </text>
+                        </g>
+                    </g>
+                    <path id="next1" d="M476 213.214L396 256.483V169.946L476 213.214Z" fill="#577590" />
+                    <path id="next2" d="M872 213.214L792 256.483V169.946L872 213.214Z" fill="#FBFFFE" />
+                </g>
+                <defs>
+                    <filter id="filter0_d_5_3" x="25.2197" y="147.351" width="351.491" height="140.847"
+                        filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                        <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                            result="hardAlpha" />
+                        <feOffset dy="4" />
+                        <feGaussianBlur stdDeviation="2" />
+                        <feComposite in2="hardAlpha" operator="out" />
+                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+                        <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3" />
+                        <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape" />
+                    </filter>
+                    <filter id="filter1_d_5_3" x="883.985" y="148.128" width="262.956" height="139.924"
+                        filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                        <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                            result="hardAlpha" />
+                        <feOffset dy="4" />
+                        <feGaussianBlur stdDeviation="2" />
+                        <feComposite in2="hardAlpha" operator="out" />
+                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0" />
+                        <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3" />
+                        <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape" />
+                    </filter>
+                    <clipPath id="clip0_5_3">
+                        <rect width="1188" height="367" fill="white" />
+                    </clipPath>
+                </defs>
             </svg>
         </div>
 
     </div>
     <div id="screenshotsSection">
-        <p style="margin: 0px 50px; font-family: 'Elsie', cursive; font-size: 30px;">App Overview</p>
-        <img class="screenshots" src="./Screenshots/screenshot1.png" alt="">
-        <img class="screenshots" src="./Screenshots/screenshot2.png" alt="">
-        <img class="screenshots" src="./Screenshots/screenshot3.png" alt="">
-        <img class="screenshots" src="./Screenshots/screenshot4.png" alt="">
-        <img class="screenshots" src="./Screenshots/screenshot5.png" alt="">
-        <img class="screenshots" src="./Screenshots/screenshot6.png" alt="">
+        <p class="sectionHeadins">App Overview</p>
+        <img class="sshots screenshots" src="./Screenshots/screenshot1.png" alt="">
+        <img class="sshots screenshots" src="./Screenshots/screenshot2.png" alt="">
+        <img class="sshots screenshots" src="./Screenshots/screenshot3.png" alt="">
+        <img class="sshots screenshotsPhone" src="./Screenshots/screenshot4.png" alt="">
+        <img class="sshots screenshotsPhone" src="./Screenshots/screenshot5.png" alt="">
+        <img class="sshots screenshotsPhone" src="./Screenshots/screenshot6.png" alt="">
         <div onclick="next()" id="next">
             <svg viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g id="rightArr">
                     <rect width="70" height="70" transform="matrix(-1 0 0 1 70 0)" fill="#FBFFFE" />
-                    <path id="Vector" d="M10 13.6485L17.4739 9L59 35L17.4319 61L10 56.3515L44.1362 35L10 13.6485V13.6485Z"
+                    <path id="Vector"
+                        d="M10 13.6485L17.4739 9L59 35L17.4319 61L10 56.3515L44.1362 35L10 13.6485V13.6485Z"
                         fill="#011627" />
                 </g>
             </svg>
@@ -1230,7 +1433,8 @@
             <svg viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g id="leftArr">
                     <rect width="70" height="70" fill="#FBFFFE" />
-                    <path id="Vector" d="M60 13.6485L52.5261 9L11 35L52.5681 61L60 56.3515L25.8638 35L60 13.6485V13.6485Z"
+                    <path id="Vector"
+                        d="M60 13.6485L52.5261 9L11 35L52.5681 61L60 56.3515L25.8638 35L60 13.6485V13.6485Z"
                         fill="#011627" />
                 </g>
             </svg>
@@ -1243,7 +1447,30 @@
     </div>
 
     <div id="msgFromDeveloper">
-        <p style="margin: 0px 50px; font-family: 'Elsie', cursive; font-size: 30px; color: #FBFFFE;">Message from the developer</p>
+        <p class="sectionHeadins" style="color: #FBFFFE;">Message from the Founder</p>
+        <div class="msgBox">
+            <div id="quotation">
+                <svg viewBox="0 0 350 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="quotation-mark-svgrepo-com 1" clip-path="url(#clip0_0_3)">
+                        <g id="Group">
+                            <path id="Vector"
+                                d="M150.299 26.634V84.884C150.299 92.784 143.895 99.185 135.995 99.185C107.809 99.185 92.477 128.094 90.352 185.151H135.995C143.895 185.151 150.299 191.558 150.299 199.455V322.447C150.299 330.343 143.895 336.745 135.995 336.745H14.301C6.398 336.745 0 330.338 0 322.447V199.455C0 172.103 2.754 147.003 8.183 124.844C13.751 102.123 22.298 82.257 33.579 65.796C45.187 48.879 59.707 35.604 76.739 26.356C93.886 17.052 113.826 12.333 136 12.333C143.895 12.333 150.299 18.734 150.299 26.634ZM334.773 99.186C342.669 99.186 349.078 92.779 349.078 84.885V26.635C349.078 18.735 342.67 12.334 334.773 12.334C312.608 12.334 292.665 17.054 275.524 26.357C258.489 35.605 243.961 48.88 232.351 65.797C221.074 82.258 212.527 102.125 206.958 124.851C201.532 147.017 198.778 172.117 198.778 199.456V322.448C198.778 330.344 205.184 336.746 213.082 336.746H334.772C342.668 336.746 349.071 330.339 349.071 322.448V199.455C349.071 191.559 342.669 185.151 334.772 185.151H289.78C291.873 128.095 306.981 99.186 334.773 99.186Z"
+                                fill="#808080" />
+                        </g>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_0_3">
+                            <rect width="349.078" height="349.078" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+
+            </div>
+            <p class="msg">
+                Typing Booster was originally being developed for me to avoid basic spelling mistakes and to type faster. Initially i wanted to speed up my typing but was not interested to use boring, theoretical application. I desired for one which would not make me feel boredom with a game like interface. I saw around and found that was not only with me but many others also feel the same thing. So I decided to come with my own.
+            </p>
+            <p class="msg"> - Abhijeet Nema <br/> (Founder & Developer)</p>
+        </div>
     </div>
 </body>
 <script>
@@ -1252,19 +1479,19 @@
     let step2 = document.getElementById("step2");
     let step3 = document.getElementById("step3");
     let imgStatus = document.getElementById("imgStatus");
-    let screenshots = document.getElementsByClassName("screenshots");
+    let screenshots = document.getElementsByClassName("sshots");
 
-    window.addEventListener("scroll",()=>{
+    window.addEventListener("scroll", () => {
         // console.log(window.scrollY);
-        if(scrollY > 665){
+        if (scrollY > 665) {
             next1.style.animationPlayState = "running";
             next2.style.animationPlayState = "running";
             step2.style.animationPlayState = "running";
             step3.style.animationPlayState = "running";
         }
     })
-    
-    Array.from(screenshots).forEach(()=>{
+
+    Array.from(screenshots).forEach(() => {
         imgStatus.innerHTML += `
             <div class="circles"></div>
         `;
@@ -1273,33 +1500,33 @@
     let circles = document.getElementsByClassName("circles");
 
     let indexToShow = 0;
-    
+
     screenshots[indexToShow].style.display = "block";
     circles[indexToShow].style.background = "#011627";
 
-    function changePicture(ind){
-        Array.from(screenshots).forEach(ss=>{
+    function changePicture(ind) {
+        Array.from(screenshots).forEach(ss => {
             ss.style.display = "none";
         })
-        
-        Array.from(circles).forEach(cir=>{
-             cir.style.background = "#577590";
+
+        Array.from(circles).forEach(cir => {
+            cir.style.background = "#577590";
         })
 
         screenshots[ind].style.display = "block";
         circles[ind].style.background = "#011627";
     }
 
-    function next(){
-        indexToShow = (indexToShow+1)%screenshots.length;
+    function next() {
+        indexToShow = (indexToShow + 1) % screenshots.length;
         // console.log(indexToShow);
         changePicture(indexToShow);
     }
 
-    function previous(){
-        if(indexToShow === 0){
+    function previous() {
+        if (indexToShow === 0) {
             // console.log(indexToShow);
-            indexToShow = screenshots.length-1;
+            indexToShow = screenshots.length - 1;
         }
         else {
             indexToShow -= 1;
@@ -1313,4 +1540,5 @@
         changePicture(indexToShow);
     }, 3000);
 </script>
+
 </html>
