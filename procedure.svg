@@ -1,0 +1,53 @@
+<svg width="1188" height="367" viewBox="0 0 1188 367" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="procedure" clip-path="url(#clip0_5_3)">
+<rect width="1188" height="367" fill="#FFEEF2"/>
+<g id="stepsDetails">
+<text id="Step 1 : Creating Account" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="29" y="34.7344">Step 1 : Creating Account</tspan></text>
+<text id="Step 3 : Start Playing" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="874" y="34.7344">Step 3 : Start Playing</tspan></text>
+<text id="Step 2 : Login" fill="black" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="518" y="34.7344">Step 2 : Login</tspan></text>
+</g>
+<g id="step1">
+<rect id="Rectangle 3" y="60.4716" width="396" height="306.528" fill="#577590"/>
+<g id="Visit Sign Up page, choose a Username, Password and Display Picture and click on Sign Up" filter="url(#filter0_d_5_3)">
+<text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="30" letter-spacing="0em"><tspan x="29" y="168.683">Visit Sign Up page, choose </tspan><tspan x="29" y="203.683">a Username, Password and </tspan><tspan x="29" y="238.683">Display Picture and click </tspan><tspan x="29" y="273.683">on Sign Up</tspan></text>
+</g>
+</g>
+<g id="step2">
+<rect id="Rectangle 2" x="396" y="60.4716" width="396" height="306.528" fill="#FBFFFE"/>
+<text id="After signing up successfully, visit Login page and enter your credentials. Click on Login" fill="#577590" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="28" letter-spacing="0em"><tspan x="489" y="156.061">After signing up </tspan><tspan x="489" y="188.061">successfully, visit Login </tspan><tspan x="489" y="220.061">page and enter your </tspan><tspan x="489" y="252.061">credentials. Click on </tspan><tspan x="489" y="284.061">Login</tspan></text>
+</g>
+<g id="step3">
+<rect id="Rectangle 4" x="792" y="60.4716" width="396" height="306.528" fill="#577590"/>
+<g id="Now, start your Typing Journey and improve your speed. Enjoy &#226;&#156;&#140;" filter="url(#filter1_d_5_3)">
+<text fill="#FBFFFE" xml:space="preserve" style="white-space: pre" font-family="Calisto MT" font-size="30" letter-spacing="0em"><tspan x="888" y="168.683">Now, start your </tspan><tspan x="888" y="203.683">Typing Journey and </tspan><tspan x="888" y="238.683">improve your speed. </tspan><tspan x="888" y="273.683">Enjoy &#x270c;</tspan></text>
+</g>
+</g>
+<path id="next1" d="M476 213.214L396 256.483V169.946L476 213.214Z" fill="#577590"/>
+<path id="next2" d="M872 213.214L792 256.483V169.946L872 213.214Z" fill="#FBFFFE"/>
+</g>
+<defs>
+<filter id="filter0_d_5_3" x="25.2197" y="147.351" width="351.491" height="140.847" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape"/>
+</filter>
+<filter id="filter1_d_5_3" x="883.985" y="148.128" width="262.956" height="139.924" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5_3"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_5_3" result="shape"/>
+</filter>
+<clipPath id="clip0_5_3">
+<rect width="1188" height="367" fill="white"/>
+</clipPath>
+</defs>
+</svg>
